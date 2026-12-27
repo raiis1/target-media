@@ -2,69 +2,110 @@
 <html lang="ar" dir="rtl" data-theme="gold">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#050508" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#040407" />
   <title>تاركت ميديا | Target Media — برمجة، مواقع، تطبيقات، ترويج وإعلانات منذ 2017</title>
   <meta name="description" content="تاركت ميديا Target Media منذ 2017 — نجهز ونبني المواقع الإلكترونية، التطبيقات، المتاجر، البوتات، الإعلانات الممولة، الرشق ودعم المشاهير وكافة خدمات السوشيال ميديا باحترافية عالية." />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Cinzel:wght@700;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* =========================================
-       THEME VARIABLES (GOLD LUXURY & CYBER PRO)
-       ========================================= */
+    /* ==========================================================
+       ULTRA-LUXURY THEME SYSTEM (GOLD / CYBER / EMERALD)
+       ========================================================== */
     :root, [data-theme="gold"] {
-      --bg-main: #050508;
-      --bg-secondary: #0b0c12;
-      --bg-card: rgba(16, 17, 26, 0.72);
-      --bg-card-hover: rgba(24, 25, 38, 0.9);
+      --bg-main: #040407;
+      --bg-secondary: #0a0b12;
+      --bg-elevated: rgba(15, 16, 25, 0.72);
+      --bg-card: rgba(14, 15, 24, 0.68);
+      --bg-card-strong: rgba(18, 19, 30, 0.88);
       --primary: #f5c542;
-      --primary-bright: #ffe17d;
-      --primary-dark: #b8860b;
+      --primary-bright: #fff0b3;
+      --primary-deep: #b8860b;
       --accent: #ff2a4b;
-      --accent-glow: rgba(255, 42, 75, 0.35);
-      --primary-glow: rgba(245, 197, 66, 0.35);
+      --accent-soft: #ff758f;
+      --primary-glow: rgba(245, 197, 66, 0.38);
+      --accent-glow: rgba(255, 42, 75, 0.34);
       --wa-green: #25d366;
-      --wa-glow: rgba(37, 211, 102, 0.45);
+      --wa-glow: rgba(37, 211, 102, 0.48);
       --text-main: #f8fafc;
-      --text-muted: #9ca3af;
-      --border: rgba(245, 197, 66, 0.22);
-      --border-strong: rgba(245, 197, 66, 0.55);
-      --gradient-hero: linear-gradient(135deg, #ffe89e 0%, #f5c542 45%, #ff4d6d 100%);
-      --star-color: 245, 197, 66;
-      --line-color: 255, 42, 75;
+      --text-soft: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border: rgba(245, 197, 66, 0.2);
+      --border-strong: rgba(245, 197, 66, 0.58);
+      --gradient-hero: linear-gradient(125deg, #fff5cc 0%, #f5c542 35%, #ff9f1c 65%, #ff2a4b 100%);
+      --gradient-foil: linear-gradient(90deg, #b8860b 0%, #fff0b3 25%, #f5c542 50%, #ff4d6d 75%, #fff0b3 100%);
+      --star-rgb: 245, 197, 66;
+      --line-rgb: 255, 42, 75;
+      --aurora-1: rgba(245, 197, 66, 0.24);
+      --aurora-2: rgba(255, 42, 75, 0.20);
+      --aurora-3: rgba(184, 134, 11, 0.16);
     }
 
     [data-theme="cyber"] {
-      --bg-main: #030712;
-      --bg-secondary: #070f21;
-      --bg-card: rgba(10, 20, 42, 0.72);
-      --bg-card-hover: rgba(15, 30, 62, 0.9);
+      --bg-main: #020612;
+      --bg-secondary: #071024;
+      --bg-elevated: rgba(9, 18, 38, 0.74);
+      --bg-card: rgba(9, 18, 38, 0.68);
+      --bg-card-strong: rgba(12, 24, 52, 0.9);
       --primary: #00f0ff;
-      --primary-bright: #7df9ff;
-      --primary-dark: #0099cc;
+      --primary-bright: #b8fbff;
+      --primary-deep: #0088cc;
       --accent: #a855f7;
-      --accent-glow: rgba(168, 85, 247, 0.4);
-      --primary-glow: rgba(0, 240, 255, 0.38);
+      --accent-soft: #d8b4fe;
+      --primary-glow: rgba(0, 240, 255, 0.42);
+      --accent-glow: rgba(168, 85, 247, 0.38);
       --wa-green: #25d366;
-      --wa-glow: rgba(37, 211, 102, 0.45);
+      --wa-glow: rgba(37, 211, 102, 0.48);
       --text-main: #f8fafc;
+      --text-soft: #cbd5e1;
       --text-muted: #94a3b8;
-      --border: rgba(0, 240, 255, 0.24);
-      --border-strong: rgba(0, 240, 255, 0.6);
-      --gradient-hero: linear-gradient(135deg, #7df9ff 0%, #00f0ff 45%, #c084fc 100%);
-      --star-color: 0, 240, 255;
-      --line-color: 168, 85, 247;
+      --border: rgba(0, 240, 255, 0.22);
+      --border-strong: rgba(0, 240, 255, 0.62);
+      --gradient-hero: linear-gradient(125deg, #c2fcff 0%, #00f0ff 40%, #818cf8 72%, #c084fc 100%);
+      --gradient-foil: linear-gradient(90deg, #0088cc 0%, #c2fcff 25%, #00f0ff 50%, #a855f7 75%, #c2fcff 100%);
+      --star-rgb: 0, 240, 255;
+      --line-rgb: 168, 85, 247;
+      --aurora-1: rgba(0, 240, 255, 0.22);
+      --aurora-2: rgba(168, 85, 247, 0.22);
+      --aurora-3: rgba(59, 130, 246, 0.16);
     }
 
-    /* =========================================
+    [data-theme="emerald"] {
+      --bg-main: #030907;
+      --bg-secondary: #071410;
+      --bg-elevated: rgba(8, 22, 17, 0.76);
+      --bg-card: rgba(8, 22, 17, 0.68);
+      --bg-card-strong: rgba(10, 28, 22, 0.9);
+      --primary: #10b981;
+      --primary-bright: #a7f3d0;
+      --primary-deep: #047857;
+      --accent: #f5c542;
+      --accent-soft: #fde68a;
+      --primary-glow: rgba(16, 185, 129, 0.42);
+      --accent-glow: rgba(245, 197, 66, 0.34);
+      --wa-green: #25d366;
+      --wa-glow: rgba(37, 211, 102, 0.48);
+      --text-main: #f8fafc;
+      --text-soft: #d1fae5;
+      --text-muted: #94a3b8;
+      --border: rgba(16, 185, 129, 0.24);
+      --border-strong: rgba(16, 185, 129, 0.6);
+      --gradient-hero: linear-gradient(125deg, #d1fae5 0%, #34d399 38%, #10b981 68%, #f5c542 100%);
+      --gradient-foil: linear-gradient(90deg, #047857 0%, #a7f3d0 25%, #10b981 50%, #f5c542 75%, #a7f3d0 100%);
+      --star-rgb: 52, 211, 153;
+      --line-rgb: 245, 197, 66;
+      --aurora-1: rgba(16, 185, 129, 0.22);
+      --aurora-2: rgba(245, 197, 66, 0.18);
+      --aurora-3: rgba(6, 95, 70, 0.2);
+    }
+
+    /* ==========================================================
        RESET & BASE
-       ========================================= */
+       ========================================================== */
     * {
       margin: 0;
       padding: 0;
@@ -83,9 +124,9 @@
       background-color: var(--bg-main);
       color: var(--text-main);
       overflow-x: hidden;
-      line-height: 1.7;
+      line-height: 1.72;
       position: relative;
-      transition: background-color 0.5s ease;
+      transition: background-color 0.6s ease;
     }
 
     .mono {
@@ -94,7 +135,22 @@
       display: inline-block;
     }
 
-    /* Custom Scrollbar */
+    /* Inline SVG Icon Wrapper */
+    .ic {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.15em;
+      height: 1.15em;
+      flex-shrink: 0;
+      vertical-align: middle;
+    }
+    .ic svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-track { background: var(--bg-main); }
     ::-webkit-scrollbar-thumb {
@@ -102,31 +158,32 @@
       border-radius: 10px;
     }
 
-    /* =========================================
-       CINEMATIC PRELOADER
-       ========================================= */
+    /* ==========================================================
+       CINEMATIC LUXURY PRELOADER
+       ========================================================== */
     #preloader {
       position: fixed;
       inset: 0;
       z-index: 99999;
-      background: #040407;
+      background: radial-gradient(circle at center, #0e0f1a 0%, #030306 75%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 18px;
-      transition: opacity 0.65s ease, visibility 0.65s ease;
+      gap: 20px;
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.7s ease, transform 0.7s ease;
     }
 
     #preloader.hidden {
       opacity: 0;
       visibility: hidden;
+      transform: scale(1.06);
       pointer-events: none;
     }
 
-    .loader-hud {
-      width: 110px;
-      height: 110px;
+    .loader-orb-wrap {
+      width: 132px;
+      height: 132px;
       position: relative;
       display: grid;
       place-items: center;
@@ -139,38 +196,82 @@
       border: 2px solid transparent;
       border-top-color: var(--primary);
       border-right-color: var(--accent);
-      animation: spin 1.1s linear infinite;
+      box-shadow: 0 0 24px var(--primary-glow);
+      animation: spin 1.15s linear infinite;
     }
 
     .loader-ring:nth-child(2) {
-      inset: 12px;
+      inset: 14px;
       border-top-color: var(--accent);
       border-left-color: var(--primary-bright);
       border-right-color: transparent;
-      animation: spinReverse 1.6s linear infinite;
+      animation: spinReverse 1.65s linear infinite;
+    }
+
+    .loader-ring:nth-child(3) {
+      inset: 28px;
+      border: 1px dashed var(--border-strong);
+      animation: spin 4s linear infinite;
     }
 
     .loader-core {
+      font-family: 'Cinzel', serif;
       font-weight: 900;
-      font-size: 1.5rem;
-      letter-spacing: 2px;
+      font-size: 1.65rem;
+      letter-spacing: 3px;
       background: var(--gradient-hero);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 0 14px var(--primary-glow));
     }
 
-    .loader-text {
+    .loader-progress-wrap {
+      width: 220px;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .loader-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--gradient-hero);
+      box-shadow: 0 0 16px var(--primary-glow);
+      transition: width 0.12s linear;
+    }
+
+    .loader-meta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      color: var(--primary);
+      font-size: 0.74rem;
+      color: var(--primary-bright);
       letter-spacing: 2px;
-      text-transform: uppercase;
-      animation: pulseText 1.2s ease-in-out infinite;
     }
 
-    /* =========================================
-       INTERACTIVE BACKGROUND CANVAS & PARALLAX
-       ========================================= */
+    /* ==========================================================
+       CUSTOM CURSOR AURA (DESKTOP) & AMBIENT BACKGROUNDS
+       ========================================================== */
+    .cursor-aura {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--primary-glow) 0%, transparent 68%);
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0;
+      transform: translate(-50%, -50%);
+      transition: opacity 0.4s ease;
+      mix-blend-mode: screen;
+    }
+
+    .cursor-aura.active { opacity: 0.45; }
+
     #space-canvas {
       position: fixed;
       inset: 0;
@@ -180,7 +281,7 @@
       pointer-events: none;
     }
 
-    .ambient-orbs {
+    .ambient-aurora {
       position: fixed;
       inset: 0;
       z-index: 0;
@@ -188,70 +289,81 @@
       overflow: hidden;
     }
 
-    .orb {
+    .aurora-blob {
       position: absolute;
       border-radius: 50%;
-      filter: blur(110px);
-      opacity: 0.22;
+      filter: blur(120px);
       will-change: transform;
-      transition: background 0.6s ease;
+      transition: background 0.7s ease;
     }
 
-    .orb-1 {
+    .aurora-1 {
+      width: 560px;
+      height: 560px;
+      background: var(--aurora-1);
+      top: -180px;
+      right: -120px;
+      animation: driftAurora 18s ease-in-out infinite alternate;
+    }
+
+    .aurora-2 {
+      width: 480px;
+      height: 480px;
+      background: var(--aurora-2);
+      bottom: -100px;
+      left: -140px;
+      animation: driftAurora 22s ease-in-out infinite alternate-reverse;
+    }
+
+    .aurora-3 {
       width: 420px;
       height: 420px;
-      background: var(--primary);
-      top: -120px;
-      right: -100px;
+      background: var(--aurora-3);
+      top: 42%;
+      right: 22%;
+      animation: driftAurora 26s ease-in-out infinite alternate;
     }
 
-    .orb-2 {
-      width: 380px;
-      height: 380px;
-      background: var(--accent);
-      bottom: 10%;
-      left: -120px;
-    }
-
-    .orb-3 {
-      width: 300px;
-      height: 300px;
-      background: var(--primary-dark);
-      top: 48%;
-      right: 15%;
-      opacity: 0.14;
-    }
-
-    /* Subtle Tech Grid Overlay */
     .tech-grid-bg {
       position: fixed;
       inset: 0;
       z-index: 0;
       pointer-events: none;
       background-image:
-        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-      background-size: 60px 60px;
-      mask-image: radial-gradient(circle at 50% 35%, black 35%, transparent 90%);
-      -webkit-mask-image: radial-gradient(circle at 50% 35%, black 35%, transparent 90%);
+        linear-gradient(rgba(255, 255, 255, 0.024) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.024) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(circle at 50% 30%, black 28%, transparent 86%);
+      -webkit-mask-image: radial-gradient(circle at 50% 30%, black 28%, transparent 86%);
     }
 
-    /* Scroll Progress Beam */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.035;
+      background-image: radial-gradient(rgba(255,255,255,0.6) 0.5px, transparent 0.5px);
+      background-size: 4px 4px;
+    }
+
     .scroll-progress {
       position: fixed;
       top: 0;
       right: 0;
       height: 3px;
       width: 0%;
-      background: linear-gradient(90deg, var(--accent), var(--primary), var(--primary-bright));
-      box-shadow: 0 0 15px var(--primary-glow);
+      background: var(--gradient-foil);
+      background-size: 200% 100%;
+      animation: foilShift 4s linear infinite;
+      box-shadow: 0 0 18px var(--primary-glow), 0 0 8px var(--accent-glow);
       z-index: 10001;
       transition: width 0.08s linear;
     }
 
-    /* =========================================
+    /* ==========================================================
        LAYOUT WRAPPER
-       ========================================= */
+       ========================================================== */
     .page-content {
       position: relative;
       z-index: 2;
@@ -259,59 +371,59 @@
 
     .container {
       width: 100%;
-      max-width: 1220px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 22px;
     }
 
     section {
-      padding: 90px 0;
+      padding: 96px 0;
       position: relative;
     }
 
-    /* =========================================
-       NAVBAR
-       ========================================= */
+    /* ==========================================================
+       FLOATING GLASS NAVBAR
+       ========================================================== */
     .navbar {
       position: fixed;
-      top: 12px;
+      top: 14px;
       left: 50%;
       transform: translateX(-50%);
       width: calc(100% - 28px);
-      max-width: 1220px;
+      max-width: 1240px;
       z-index: 999;
-      background: rgba(10, 11, 18, 0.72);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: rgba(8, 9, 16, 0.65);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
       border: 1px solid var(--border);
-      border-radius: 20px;
+      border-radius: 22px;
       padding: 10px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
-      transition: all 0.35s ease;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .navbar.scrolled {
       top: 8px;
-      background: rgba(7, 8, 14, 0.9);
+      background: rgba(6, 7, 13, 0.88);
       border-color: var(--border-strong);
-      box-shadow: 0 16px 45px rgba(0, 0, 0, 0.7), 0 0 20px var(--primary-glow);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.78), 0 0 28px var(--primary-glow);
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 12px;
       text-decoration: none;
       color: var(--text-main);
     }
 
     .brand-emblem {
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       position: relative;
       display: grid;
       place-items: center;
@@ -321,7 +433,7 @@
     .brand-emblem svg {
       width: 100%;
       height: 100%;
-      filter: drop-shadow(0 0 8px var(--primary-glow));
+      filter: drop-shadow(0 0 10px var(--primary-glow));
     }
 
     .brand-emblem .hud-spin {
@@ -336,39 +448,62 @@
     }
 
     .brand-title {
-      font-size: 1.1rem;
+      font-family: 'Cinzel', serif;
+      font-size: 1.12rem;
       font-weight: 900;
-      background: var(--gradient-hero);
+      letter-spacing: 1.2px;
+      background: var(--gradient-foil);
+      background-size: 220% auto;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      animation: foilShift 6s linear infinite;
     }
 
     .brand-sub {
-      font-size: 0.7rem;
+      font-size: 0.72rem;
       color: var(--text-muted);
-      letter-spacing: 0.5px;
+      font-weight: 700;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
       list-style: none;
     }
 
     .nav-links a {
       text-decoration: none;
-      color: var(--text-muted);
-      font-size: 0.9rem;
+      color: var(--text-soft);
+      font-size: 0.88rem;
       font-weight: 700;
-      padding: 7px 13px;
+      padding: 8px 13px;
       border-radius: 12px;
+      position: relative;
       transition: all 0.25s ease;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      right: 50%;
+      transform: translateX(50%) scaleX(0);
+      width: 22px;
+      height: 2px;
+      border-radius: 99px;
+      background: var(--primary);
+      box-shadow: 0 0 8px var(--primary-glow);
+      transition: transform 0.28s ease;
     }
 
     .nav-links a:hover, .nav-links a.active {
       color: var(--primary-bright);
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .nav-links a:hover::after, .nav-links a.active::after {
+      transform: translateX(50%) scaleX(1);
     }
 
     .nav-actions {
@@ -377,46 +512,53 @@
       gap: 8px;
     }
 
-    .theme-btn {
+    .icon-btn {
       width: 40px;
       height: 40px;
       border-radius: 12px;
       border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.04);
       color: var(--primary);
       cursor: pointer;
       display: grid;
       place-items: center;
-      font-size: 1rem;
+      font-size: 1.05rem;
       transition: all 0.3s ease;
     }
 
-    .theme-btn:hover {
+    .icon-btn:hover {
       background: var(--primary);
       color: #050508;
-      transform: rotate(25deg) scale(1.06);
-      box-shadow: 0 0 18px var(--primary-glow);
+      transform: translateY(-2px) scale(1.06);
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    .icon-btn.sound-on {
+      border-color: var(--border-strong);
+      box-shadow: 0 0 14px var(--primary-glow);
     }
 
     .btn-wa-mini {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 9px 16px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #25d366, #128c7e);
+      gap: 8px;
+      padding: 9px 17px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
       color: #fff;
       font-weight: 800;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       text-decoration: none;
-      box-shadow: 0 6px 20px var(--wa-glow);
+      box-shadow: 0 8px 24px var(--wa-glow);
       transition: all 0.3s ease;
       white-space: nowrap;
+      position: relative;
+      overflow: hidden;
     }
 
     .btn-wa-mini:hover {
       transform: translateY(-2px) scale(1.03);
-      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.6);
+      box-shadow: 0 12px 32px rgba(37, 211, 102, 0.65);
     }
 
     .menu-toggle {
@@ -427,32 +569,31 @@
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.05);
       color: var(--text-main);
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       cursor: pointer;
       align-items: center;
       justify-content: center;
     }
 
-    /* Mobile Drawer */
     .mobile-menu {
       position: fixed;
-      top: 80px;
+      top: 84px;
       right: 14px;
       left: 14px;
       z-index: 998;
-      background: rgba(9, 10, 18, 0.96);
-      backdrop-filter: blur(22px);
+      background: rgba(7, 8, 15, 0.96);
+      backdrop-filter: blur(24px);
       border: 1px solid var(--border-strong);
       border-radius: 22px;
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       gap: 8px;
       opacity: 0;
       transform: translateY(-16px) scale(0.97);
       pointer-events: none;
-      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+      transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.85);
     }
 
     .mobile-menu.open {
@@ -472,29 +613,31 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      transition: all 0.25s ease;
     }
 
     .mobile-menu a:hover {
       border-color: var(--primary);
       color: var(--primary-bright);
+      background: rgba(255, 255, 255, 0.06);
     }
 
-    /* =========================================
-       HERO SECTION (3D HUD + TERMINAL)
-       ========================================= */
+    /* ==========================================================
+       HERO SECTION — CINEMATIC 3D GYROSCOPIC LUXURY
+       ========================================================== */
     .hero {
       min-height: 100vh;
       display: flex;
       align-items: center;
-      padding-top: 125px;
-      padding-bottom: 70px;
+      padding-top: 130px;
+      padding-bottom: 72px;
       position: relative;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 44px;
+      grid-template-columns: 1.16fr 0.84fr;
+      gap: 48px;
       align-items: center;
     }
 
@@ -502,15 +645,29 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 7px 16px;
+      padding: 8px 18px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-strong);
-      font-size: 0.85rem;
-      font-weight: 700;
+      font-size: 0.84rem;
+      font-weight: 800;
       color: var(--primary-bright);
-      margin-bottom: 20px;
-      box-shadow: 0 0 25px var(--primary-glow);
+      margin-bottom: 22px;
+      box-shadow: 0 0 30px var(--primary-glow), inset 0 1px 0 rgba(255,255,255,0.12);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-badge::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.22), transparent);
+      transform: skewX(-25deg);
+      animation: shineSweep 4.5s infinite;
     }
 
     .live-dot {
@@ -518,43 +675,70 @@
       height: 9px;
       border-radius: 50%;
       background: var(--wa-green);
-      box-shadow: 0 0 12px var(--wa-green);
-      animation: pulseDot 1.6s infinite;
+      box-shadow: 0 0 14px var(--wa-green);
+      animation: pulseDot 1.5s infinite;
+      flex-shrink: 0;
     }
 
     .hero-title {
-      font-size: clamp(2.1rem, 4.7vw, 3.85rem);
+      font-size: clamp(2.15rem, 4.8vw, 3.95rem);
       font-weight: 900;
-      line-height: 1.22;
-      margin-bottom: 18px;
+      line-height: 1.2;
+      margin-bottom: 20px;
       letter-spacing: -0.5px;
     }
 
-    .hero-title .gradient-text {
-      background: var(--gradient-hero);
+    .hero-title .foil-text {
+      background: var(--gradient-foil);
+      background-size: 240% auto;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 6px 24px var(--primary-glow));
+      animation: foilShift 5.5s linear infinite;
+      filter: drop-shadow(0 8px 28px var(--primary-glow));
+      display: inline-block;
     }
 
     .hero-desc {
       font-size: 1.08rem;
-      color: #cbd5e1;
-      max-width: 600px;
-      margin-bottom: 24px;
+      color: var(--text-soft);
+      max-width: 610px;
+      margin-bottom: 26px;
     }
 
-    /* Programmer Terminal Box */
+    .hero-desc strong { color: var(--primary-bright); }
+
     .code-terminal {
-      background: rgba(8, 10, 18, 0.85);
+      background: rgba(7, 9, 17, 0.84);
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px 18px;
-      margin-bottom: 28px;
-      max-width: 560px;
-      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), inset 0 0 25px rgba(255, 255, 255, 0.02);
+      border-radius: 18px;
+      padding: 15px 18px;
+      margin-bottom: 30px;
+      max-width: 575px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
       position: relative;
       overflow: hidden;
+    }
+
+    .code-terminal::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--gradient-foil);
+      background-size: 200% auto;
+      animation: foilShift 4s linear infinite;
+    }
+
+    .terminal-scanline {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 0%, rgba(255,255,255,0.03) 50%, transparent 100%);
+      height: 38%;
+      animation: scanlineMove 4.5s linear infinite;
+      pointer-events: none;
     }
 
     .terminal-header {
@@ -576,27 +760,40 @@
       height: 10px;
       border-radius: 50%;
     }
+    .terminal-dots span:nth-child(1) { background: #ff5f56; box-shadow: 0 0 8px rgba(255,95,86,0.5); }
+    .terminal-dots span:nth-child(2) { background: #ffbd2e; box-shadow: 0 0 8px rgba(255,189,46,0.5); }
+    .terminal-dots span:nth-child(3) { background: #27c93f; box-shadow: 0 0 8px rgba(39,201,63,0.5); }
 
-    .terminal-dots span:nth-child(1) { background: #ff5f56; }
-    .terminal-dots span:nth-child(2) { background: #ffbd2e; }
-    .terminal-dots span:nth-child(3) { background: #27c93f; }
-
-    .terminal-tag {
+    .terminal-status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
       color: var(--text-muted);
     }
 
+    .status-pill {
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: rgba(37, 211, 102, 0.14);
+      border: 1px solid rgba(37, 211, 102, 0.4);
+      color: #4ade80;
+      font-weight: 700;
+    }
+
     .terminal-line {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       color: var(--primary-bright);
       direction: ltr;
       text-align: left;
       min-height: 24px;
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
+      position: relative;
+      z-index: 2;
     }
 
     .terminal-prefix { color: var(--accent); font-weight: 700; }
@@ -605,14 +802,14 @@
       width: 8px;
       height: 16px;
       background: var(--primary);
+      box-shadow: 0 0 10px var(--primary-glow);
       animation: blink 0.8s steps(1) infinite;
     }
 
-    /* Hero Buttons */
     .hero-buttons {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 15px;
       margin-bottom: 30px;
     }
 
@@ -622,16 +819,16 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 15px 28px;
+      padding: 16px 30px;
       border-radius: 16px;
-      background: linear-gradient(135deg, #25d366 0%, #16a34a 100%);
+      background: linear-gradient(135deg, #25d366 0%, #15803d 100%);
       color: #fff;
-      font-size: 1.05rem;
+      font-size: 1.04rem;
       font-weight: 900;
       text-decoration: none;
-      box-shadow: 0 12px 35px var(--wa-glow);
+      box-shadow: 0 14px 38px var(--wa-glow), inset 0 1px 0 rgba(255,255,255,0.3);
       overflow: hidden;
-      transition: all 0.3s ease;
+      transition: transform 0.25s ease, box-shadow 0.3s ease;
     }
 
     .btn-primary-wa::after {
@@ -639,40 +836,62 @@
       position: absolute;
       top: 0;
       left: -120%;
-      width: 60%;
+      width: 55%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.42), transparent);
       transform: skewX(-25deg);
       animation: shineSweep 3.2s infinite;
     }
 
     .btn-primary-wa:hover {
-      transform: translateY(-4px) scale(1.02);
-      box-shadow: 0 18px 45px rgba(37, 211, 102, 0.65);
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 20px 50px rgba(37, 211, 102, 0.68);
     }
 
-    .btn-gold-outline {
+    .btn-luxury-border {
+      position: relative;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      padding: 2px;
+      border-radius: 17px;
+      text-decoration: none;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-luxury-border::before {
+      content: '';
+      position: absolute;
+      width: 240%;
+      height: 240%;
+      background: conic-gradient(from 0deg, transparent 0%, var(--primary) 20%, var(--accent) 40%, transparent 60%, var(--primary-bright) 80%, transparent 100%);
+      animation: spin 3.6s linear infinite;
+    }
+
+    .btn-luxury-inner {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
       gap: 10px;
-      padding: 15px 26px;
-      border-radius: 16px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1.5px solid var(--border-strong);
+      padding: 14px 26px;
+      border-radius: 15px;
+      background: rgba(9, 10, 18, 0.92);
       color: var(--primary-bright);
       font-size: 1rem;
       font-weight: 800;
-      text-decoration: none;
-      backdrop-filter: blur(10px);
       transition: all 0.3s ease;
     }
 
-    .btn-gold-outline:hover {
+    .btn-luxury-border:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 14px 36px var(--primary-glow);
+    }
+
+    .btn-luxury-border:hover .btn-luxury-inner {
       background: var(--primary);
       color: #050508;
-      transform: translateY(-4px);
-      box-shadow: 0 12px 32px var(--primary-glow);
     }
 
     .hero-trust {
@@ -686,127 +905,186 @@
     .hero-trust span {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
     }
 
-    .hero-trust i {
+    .hero-trust .ic {
       color: var(--primary);
+      filter: drop-shadow(0 0 6px var(--primary-glow));
     }
 
-    /* Hero Right: 3D Interactive HUD Core */
+    /* Hero 3D Gyroscopic Hologram Visual */
     .hero-visual {
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 420px;
-      perspective: 1100px;
+      min-height: 440px;
+      perspective: 1200px;
     }
 
     .hud-stage {
       position: relative;
-      width: 370px;
-      height: 370px;
+      width: 390px;
+      height: 390px;
       display: grid;
       place-items: center;
       transform-style: preserve-3d;
-      transition: transform 0.2s ease-out;
+      transition: transform 0.22s ease-out;
     }
 
-    .hud-circle {
+    .hud-aura-glow {
+      position: absolute;
+      width: 82%;
+      height: 82%;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--primary-glow) 0%, var(--accent-glow) 45%, transparent 72%);
+      filter: blur(28px);
+      animation: pulseOrb 4.2s ease-in-out infinite;
+    }
+
+    .hud-orbit {
       position: absolute;
       border-radius: 50%;
       pointer-events: none;
     }
 
-    .hud-c1 {
+    .hud-orbit-1 {
       width: 100%;
       height: 100%;
       border: 1.5px dashed var(--border-strong);
-      animation: spin 28s linear infinite;
+      animation: spin 30s linear infinite;
     }
 
-    .hud-c2 {
-      width: 82%;
-      height: 82%;
+    .hud-orbit-2 {
+      width: 88%;
+      height: 88%;
       border: 2px solid transparent;
       border-top-color: var(--primary);
       border-bottom-color: var(--accent);
-      box-shadow: 0 0 35px var(--primary-glow);
-      animation: spinReverse 14s linear infinite;
+      box-shadow: 0 0 36px var(--primary-glow);
+      animation: spinReverse 13s linear infinite;
     }
 
-    .hud-c3 {
-      width: 64%;
-      height: 64%;
-      border: 1px solid var(--border);
-      background: radial-gradient(circle, rgba(245, 197, 66, 0.14) 0%, rgba(5, 5, 8, 0.85) 72%);
-      backdrop-filter: blur(12px);
+    .hud-gyro-x {
+      width: 94%;
+      height: 94%;
+      border: 1.5px solid var(--border);
+      border-left-color: var(--primary-bright);
+      animation: gyroX 9s linear infinite;
+    }
+
+    .hud-gyro-y {
+      width: 78%;
+      height: 78%;
+      border: 1.5px solid transparent;
+      border-right-color: var(--accent);
+      border-left-color: var(--primary);
+      animation: gyroY 11s linear infinite;
+    }
+
+    .hud-core {
+      width: 62%;
+      height: 62%;
+      border-radius: 50%;
+      border: 1.5px solid var(--border-strong);
+      background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.1), rgba(8, 9, 16, 0.92) 70%);
+      backdrop-filter: blur(18px);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
       padding: 18px;
-      box-shadow: 0 0 50px var(--primary-glow), inset 0 0 30px var(--accent-glow);
-      z-index: 3;
+      box-shadow: 0 0 60px var(--primary-glow), inset 0 0 34px var(--accent-glow);
+      position: relative;
+      overflow: hidden;
+      z-index: 4;
+    }
+
+    .hud-core::before {
+      content: '';
+      position: absolute;
+      inset: -10%;
+      background: conic-gradient(from 0deg, transparent 0deg, transparent 285deg, var(--primary-glow) 360deg);
+      animation: spin 4.2s linear infinite;
+      opacity: 0.65;
+    }
+
+    .hud-core-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
     .hud-logo-big {
       width: 78px;
       height: 78px;
       margin-bottom: 6px;
-      filter: drop-shadow(0 0 18px var(--primary-glow));
-      animation: floatY 3.5s ease-in-out infinite;
+      filter: drop-shadow(0 0 20px var(--primary-glow));
+      animation: floatY 3.4s ease-in-out infinite;
     }
 
     .hud-brand-name {
+      font-family: 'Cinzel', serif;
       font-weight: 900;
-      font-size: 1.25rem;
-      background: var(--gradient-hero);
+      font-size: 1.18rem;
+      letter-spacing: 2px;
+      background: var(--gradient-foil);
+      background-size: 200% auto;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      animation: foilShift 5s linear infinite;
     }
 
     .hud-since {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       color: var(--primary-bright);
-      letter-spacing: 2px;
-      margin-top: 2px;
+      letter-spacing: 2.5px;
+      margin-top: 3px;
     }
 
-    /* Floating Mini Stat Chips around HUD */
     .float-chip {
       position: absolute;
-      background: rgba(12, 14, 24, 0.86);
-      backdrop-filter: blur(14px);
+      background: rgba(10, 12, 22, 0.86);
+      backdrop-filter: blur(18px);
       border: 1px solid var(--border-strong);
       border-radius: 16px;
-      padding: 10px 14px;
+      padding: 10px 15px;
       display: flex;
       align-items: center;
-      gap: 10px;
-      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.65);
-      z-index: 5;
+      gap: 11px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72), 0 0 18px var(--primary-glow);
+      z-index: 6;
       white-space: nowrap;
-      animation: floatY 4.2s ease-in-out infinite;
+      animation: floatY 4.4s ease-in-out infinite;
+      transition: transform 0.3s ease, border-color 0.3s ease;
     }
 
-    .float-chip i {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
+    .float-chip:hover {
+      border-color: var(--primary-bright);
+      transform: scale(1.06) !important;
+    }
+
+    .chip-icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
       display: grid;
       place-items: center;
-      background: rgba(255, 255, 255, 0.06);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
       color: var(--primary);
-      font-size: 1rem;
+      font-size: 1.05rem;
+      flex-shrink: 0;
     }
 
     .float-chip strong {
       display: block;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       line-height: 1.2;
       color: #fff;
     }
@@ -817,121 +1095,159 @@
       color: var(--text-muted);
     }
 
-    .chip-1 { top: 8px; right: -12px; animation-delay: 0s; }
-    .chip-2 { bottom: 26px; right: -22px; animation-delay: 1.2s; }
-    .chip-3 { top: 55px; left: -24px; animation-delay: 0.7s; }
-    .chip-4 { bottom: 8px; left: -10px; animation-delay: 1.8s; }
+    .chip-1 { top: 4px; right: -16px; animation-delay: 0s; }
+    .chip-2 { bottom: 20px; right: -26px; animation-delay: 1.2s; }
+    .chip-3 { top: 52px; left: -28px; animation-delay: 0.6s; }
+    .chip-4 { bottom: 4px; left: -14px; animation-delay: 1.8s; }
 
-    /* =========================================
-       INFINITE GLOWING PLATFORMS MARQUEE
-       ========================================= */
-    .marquee-wrap {
+    /* ==========================================================
+       DUAL LUXURY MARQUEE RIBBON
+       ========================================================== */
+    .marquee-section {
       position: relative;
       overflow: hidden;
       padding: 20px 0;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.02);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.015);
+      backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .marquee-section::before,
+    .marquee-section::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 90px;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .marquee-section::before {
+      right: 0;
+      background: linear-gradient(270deg, var(--bg-main), transparent);
+    }
+
+    .marquee-section::after {
+      left: 0;
+      background: linear-gradient(90deg, var(--bg-main), transparent);
     }
 
     .marquee-track {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       width: max-content;
-      animation: marqueeScroll 28s linear infinite;
+      animation: marqueeScroll 30s linear infinite;
     }
 
-    .marquee-wrap:hover .marquee-track {
-      animation-play-state: paused;
+    .marquee-track.reverse {
+      animation: marqueeScrollReverse 34s linear infinite;
     }
+
+    .marquee-section:hover .marquee-track { animation-play-state: paused; }
 
     .plat-pill {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 20px;
+      padding: 10px 22px;
       border-radius: 999px;
       background: var(--bg-card);
       border: 1px solid var(--border);
       font-weight: 800;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-main);
       white-space: nowrap;
       transition: all 0.3s ease;
     }
 
-    .plat-pill i {
-      font-size: 1.15rem;
+    .plat-pill .ic {
+      font-size: 1.12rem;
       color: var(--primary);
+    }
+
+    .plat-pill.subtle {
+      background: rgba(255, 255, 255, 0.025);
+      border-color: rgba(255, 255, 255, 0.08);
+      color: var(--text-soft);
+      font-size: 0.84rem;
+      padding: 8px 18px;
     }
 
     .plat-pill:hover {
       border-color: var(--primary);
       transform: translateY(-3px);
-      box-shadow: 0 8px 22px var(--primary-glow);
+      box-shadow: 0 10px 26px var(--primary-glow);
     }
 
-    /* =========================================
+    /* ==========================================================
        SECTION HEADERS
-       ========================================= */
+       ========================================================== */
     .sec-head {
       text-align: center;
-      max-width: 720px;
-      margin: 0 auto 52px;
+      max-width: 750px;
+      margin: 0 auto 56px;
     }
 
     .sec-tag {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 16px;
+      padding: 7px 18px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      color: var(--primary);
+      border: 1px solid var(--border-strong);
+      color: var(--primary-bright);
       font-size: 0.84rem;
       font-weight: 800;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
+      box-shadow: 0 0 22px var(--primary-glow);
     }
 
     .sec-title {
-      font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+      font-size: clamp(1.85rem, 3.8vw, 2.95rem);
       font-weight: 900;
-      line-height: 1.28;
-      margin-bottom: 12px;
+      line-height: 1.26;
+      margin-bottom: 14px;
     }
 
     .sec-title span {
-      background: var(--gradient-hero);
+      background: var(--gradient-foil);
+      background-size: 220% auto;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      animation: foilShift 6s linear infinite;
     }
 
     .sec-sub {
       color: var(--text-muted);
-      font-size: 1rem;
+      font-size: 1.02rem;
     }
 
-    /* =========================================
-       STATS COUNTERS BAR
-       ========================================= */
+    /* ==========================================================
+       STATS BENTO CARDS
+       ========================================================== */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+      gap: 20px;
     }
 
     .stat-card {
       background: var(--bg-card);
-      backdrop-filter: blur(16px);
+      backdrop-filter: blur(18px);
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 28px 20px;
+      border-radius: 26px;
+      padding: 32px 22px;
       text-align: center;
       position: relative;
       overflow: hidden;
-      transition: all 0.35s ease;
+      transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
     }
 
     .stat-card::before {
@@ -941,64 +1257,66 @@
       left: 0;
       right: 0;
       height: 3px;
-      background: linear-gradient(90deg, transparent, var(--primary), var(--accent), transparent);
-      opacity: 0.7;
+      background: var(--gradient-foil);
+      background-size: 200% auto;
+      animation: foilShift 5s linear infinite;
     }
 
     .stat-card:hover {
-      transform: translateY(-7px);
+      transform: translateY(-9px);
       border-color: var(--border-strong);
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55), 0 0 25px var(--primary-glow);
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.65), 0 0 32px var(--primary-glow);
     }
 
     .stat-icon {
-      width: 52px;
-      height: 52px;
-      margin: 0 auto 14px;
-      border-radius: 15px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border-strong);
       display: grid;
       place-items: center;
-      font-size: 1.4rem;
+      font-size: 1.5rem;
       color: var(--primary);
+      box-shadow: 0 10px 26px rgba(0,0,0,0.4), 0 0 18px var(--primary-glow);
     }
 
     .stat-num {
-      font-size: 2.2rem;
+      font-size: 2.45rem;
       font-weight: 900;
       background: var(--gradient-hero);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       line-height: 1.1;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
       direction: ltr;
       display: inline-block;
     }
 
     .stat-label {
-      color: var(--text-muted);
+      color: var(--text-soft);
       font-size: 0.92rem;
       font-weight: 700;
     }
 
-    /* =========================================
-       SERVICES WITH INTERACTIVE FILTERS & 3D TILT
-       ========================================= */
+    /* ==========================================================
+       SERVICES WITH 3D TILT & SPOTLIGHT
+       ========================================================== */
     .filter-tabs {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 10px;
-      margin-bottom: 36px;
+      margin-bottom: 42px;
     }
 
     .filter-btn {
-      padding: 10px 22px;
-      border-radius: 14px;
+      padding: 11px 24px;
+      border-radius: 15px;
       border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--text-soft);
       font-family: 'Cairo', sans-serif;
       font-size: 0.92rem;
       font-weight: 800;
@@ -1010,90 +1328,96 @@
       background: var(--gradient-hero);
       color: #050508;
       border-color: transparent;
-      box-shadow: 0 10px 28px var(--primary-glow);
-      transform: translateY(-2px);
+      box-shadow: 0 12px 30px var(--primary-glow);
+      transform: translateY(-3px);
     }
 
     .services-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      gap: 24px;
     }
 
     .service-card {
       background: var(--bg-card);
-      backdrop-filter: blur(16px);
+      backdrop-filter: blur(18px);
       border: 1px solid var(--border);
-      border-radius: 24px;
+      border-radius: 26px;
       padding: 28px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       position: relative;
       overflow: hidden;
-      transition: transform 0.25s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      transition: transform 0.25s ease, border-color 0.35s ease, box-shadow 0.35s ease;
       transform-style: preserve-3d;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
     }
 
-    .service-card.hide {
-      display: none;
-    }
+    .service-card.hide { display: none; }
 
     .service-card::after {
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(245, 197, 66, 0.14), transparent 55%);
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--primary-glow), transparent 52%);
       opacity: 0;
       transition: opacity 0.35s ease;
       pointer-events: none;
     }
 
-    [data-theme="cyber"] .service-card::after {
-      background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), rgba(0, 240, 255, 0.16), transparent 55%);
-    }
-
-    .service-card:hover::after { opacity: 1; }
+    .service-card:hover::after { opacity: 0.42; }
 
     .service-card:hover {
       border-color: var(--border-strong);
-      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65), 0 0 28px var(--primary-glow);
+      box-shadow: 0 26px 58px rgba(0, 0, 0, 0.72), 0 0 34px var(--primary-glow);
     }
 
     .srv-top {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      margin-bottom: 18px;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 2;
     }
 
     .srv-icon {
-      width: 58px;
-      height: 58px;
-      border-radius: 18px;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+      width: 60px;
+      height: 60px;
+      border-radius: 19px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02));
       border: 1px solid var(--border-strong);
       display: grid;
       place-items: center;
-      font-size: 1.55rem;
+      font-size: 1.6rem;
       color: var(--primary);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 18px var(--primary-glow);
+      transition: transform 0.35s ease;
+    }
+
+    .service-card:hover .srv-icon {
+      transform: scale(1.1) rotate(-4deg);
     }
 
     .srv-badge {
-      font-size: 0.72rem;
+      font-size: 0.73rem;
       font-weight: 800;
-      padding: 4px 11px;
+      padding: 5px 12px;
       border-radius: 999px;
       background: rgba(255, 42, 75, 0.16);
       border: 1px solid rgba(255, 42, 75, 0.45);
-      color: #ff8fa3;
+      color: var(--accent-soft);
     }
 
     [data-theme="cyber"] .srv-badge {
       background: rgba(168, 85, 247, 0.18);
       border-color: rgba(168, 85, 247, 0.5);
-      color: #d8b4fe;
+    }
+
+    [data-theme="emerald"] .srv-badge {
+      background: rgba(245, 197, 66, 0.16);
+      border-color: rgba(245, 197, 66, 0.45);
     }
 
     .srv-title {
@@ -1101,12 +1425,16 @@
       font-weight: 900;
       margin-bottom: 10px;
       color: #fff;
+      position: relative;
+      z-index: 2;
     }
 
     .srv-desc {
       font-size: 0.92rem;
       color: var(--text-muted);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 2;
     }
 
     .srv-list {
@@ -1114,31 +1442,40 @@
       margin-bottom: 22px;
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 8px;
+      position: relative;
+      z-index: 2;
     }
 
     .srv-list li {
       font-size: 0.86rem;
-      color: #dbeafe;
+      color: #e2e8f0;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
     }
 
-    .srv-list li i {
+    .srv-list li .ic {
       color: var(--primary);
-      font-size: 0.78rem;
+      font-size: 0.88rem;
+    }
+
+    .srv-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      position: relative;
+      z-index: 2;
     }
 
     .srv-wa-btn {
-      width: 100%;
-      padding: 12px 16px;
+      padding: 12px 14px;
       border-radius: 14px;
       background: rgba(37, 211, 102, 0.12);
       border: 1px solid rgba(37, 211, 102, 0.45);
       color: #4ade80;
       font-weight: 800;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       text-decoration: none;
       display: flex;
       align-items: center;
@@ -1148,67 +1485,116 @@
     }
 
     .srv-wa-btn:hover {
-      background: linear-gradient(135deg, #25d366, #16a34a);
+      background: linear-gradient(135deg, #25d366, #15803d);
       color: #fff;
       border-color: transparent;
-      box-shadow: 0 10px 25px var(--wa-glow);
+      box-shadow: 0 10px 26px var(--wa-glow);
       transform: translateY(-2px);
     }
 
-    /* =========================================
-       PROVEN RESULTS / SUCCESS SHOWCASE
-       ========================================= */
+    .srv-add-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--primary-bright);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .srv-add-btn:hover, .srv-add-btn.added {
+      background: var(--primary);
+      color: #050508;
+      border-color: transparent;
+      box-shadow: 0 0 18px var(--primary-glow);
+    }
+
+    /* ==========================================================
+       PROVEN RESULTS WITH ANIMATED SVG GROWTH CURVES
+       ========================================================== */
     .results-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      gap: 24px;
     }
 
     .result-card {
       background: var(--bg-card);
-      backdrop-filter: blur(16px);
+      backdrop-filter: blur(18px);
       border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 26px;
+      border-radius: 26px;
+      padding: 28px;
       position: relative;
       overflow: hidden;
-      transition: all 0.35s ease;
+      transition: all 0.4s ease;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
     }
 
     .result-card:hover {
-      transform: translateY(-6px);
+      transform: translateY(-8px);
       border-color: var(--border-strong);
-      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6), 0 0 25px var(--primary-glow);
+      box-shadow: 0 26px 55px rgba(0, 0, 0, 0.68), 0 0 32px var(--primary-glow);
     }
 
     .result-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .result-kpi {
-      font-size: 1.9rem;
+      font-size: 2.15rem;
       font-weight: 900;
-      background: var(--gradient-hero);
+      background: var(--gradient-foil);
+      background-size: 200% auto;
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
+      animation: foilShift 5s linear infinite;
       direction: ltr;
     }
 
     .result-chip {
-      padding: 5px 12px;
+      padding: 5px 13px;
       border-radius: 999px;
       background: rgba(37, 211, 102, 0.14);
       color: #4ade80;
-      border: 1px solid rgba(37, 211, 102, 0.35);
+      border: 1px solid rgba(37, 211, 102, 0.38);
       font-size: 0.78rem;
       font-weight: 800;
     }
 
+    .sparkline-box {
+      width: 100%;
+      height: 62px;
+      margin-bottom: 16px;
+    }
+
+    .sparkline-box svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .spark-path {
+      fill: none;
+      stroke: var(--primary);
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      filter: drop-shadow(0 0 8px var(--primary-glow));
+      transition: stroke-dashoffset 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible .spark-path { stroke-dashoffset: 0; }
+
     .result-card h3 {
-      font-size: 1.15rem;
+      font-size: 1.16rem;
       font-weight: 800;
       margin-bottom: 8px;
     }
@@ -1231,9 +1617,9 @@
       height: 100%;
       width: 0%;
       border-radius: 999px;
-      background: linear-gradient(90deg, var(--accent), var(--primary));
-      box-shadow: 0 0 12px var(--primary-glow);
-      transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+      background: var(--gradient-hero);
+      box-shadow: 0 0 14px var(--primary-glow);
+      transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .result-meta {
@@ -1244,23 +1630,35 @@
       font-weight: 700;
     }
 
-    /* =========================================
+    /* ==========================================================
        INTERACTIVE SMART ORDER BUILDER
-       ========================================= */
+       ========================================================== */
     .builder-box {
-      background: linear-gradient(145deg, rgba(16, 18, 30, 0.88), rgba(9, 10, 18, 0.94));
+      background: linear-gradient(145deg, rgba(14, 16, 28, 0.9), rgba(7, 8, 16, 0.95));
       border: 1.5px solid var(--border-strong);
-      border-radius: 30px;
-      padding: 36px;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75), 0 0 40px var(--primary-glow);
+      border-radius: 32px;
+      padding: 38px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.8), 0 0 48px var(--primary-glow);
       position: relative;
       overflow: hidden;
     }
 
+    .builder-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-foil);
+      background-size: 200% auto;
+      animation: foilShift 4.5s linear infinite;
+    }
+
     .builder-grid {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 30px;
+      grid-template-columns: 1.24fr 0.76fr;
+      gap: 32px;
       align-items: start;
     }
 
@@ -1268,22 +1666,23 @@
       font-size: 0.98rem;
       font-weight: 800;
       color: var(--primary-bright);
-      margin-bottom: 12px;
+      margin-bottom: 13px;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
     }
 
     .step-num {
-      width: 26px;
-      height: 26px;
-      border-radius: 8px;
-      background: var(--primary);
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--gradient-hero);
       color: #050508;
       display: grid;
       place-items: center;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       font-weight: 900;
+      box-shadow: 0 0 14px var(--primary-glow);
     }
 
     .chips-wrap {
@@ -1319,19 +1718,18 @@
       color: #050508;
       border-color: transparent;
       font-weight: 900;
-      box-shadow: 0 8px 22px var(--primary-glow);
+      box-shadow: 0 10px 26px var(--primary-glow);
     }
 
     .builder-inputs {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
-      margin-bottom: 10px;
     }
 
     .pro-input {
       width: 100%;
-      padding: 13px 16px;
+      padding: 14px 16px;
       border-radius: 14px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border);
@@ -1344,76 +1742,159 @@
 
     .pro-input:focus {
       border-color: var(--primary);
-      box-shadow: 0 0 18px var(--primary-glow);
+      box-shadow: 0 0 22px var(--primary-glow);
     }
 
     .summary-panel {
-      background: rgba(5, 6, 12, 0.85);
-      border: 1px solid var(--border);
-      border-radius: 22px;
+      background: rgba(5, 6, 12, 0.88);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
       padding: 24px;
       position: sticky;
       top: 100px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+    }
+
+    .summary-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
     }
 
     .summary-title {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 900;
-      margin-bottom: 14px;
       display: flex;
       align-items: center;
       gap: 9px;
       color: var(--primary-bright);
     }
 
+    .count-badge {
+      padding: 3px 10px;
+      border-radius: 99px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
     .summary-preview {
       background: rgba(255, 255, 255, 0.03);
       border: 1px dashed var(--border);
-      border-radius: 14px;
-      padding: 14px;
+      border-radius: 15px;
+      padding: 15px;
       font-size: 0.86rem;
       color: #cbd5e1;
       white-space: pre-line;
-      min-height: 150px;
-      margin-bottom: 18px;
-      line-height: 1.75;
+      min-height: 165px;
+      margin-bottom: 16px;
+      line-height: 1.78;
     }
 
-    /* =========================================
-       TIMELINE (SINCE 2017)
-       ========================================= */
+    .summary-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn-copy-order {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255,255,255,0.04);
+      color: var(--primary-bright);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.25s ease;
+    }
+
+    .btn-copy-order:hover {
+      background: var(--primary);
+      color: #050508;
+      box-shadow: 0 8px 24px var(--primary-glow);
+    }
+
+    /* ==========================================================
+       TIMELINE WITH GLOWING LASER LINE (SINCE 2017)
+       ========================================================== */
     .timeline-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+      gap: 20px;
       position: relative;
+    }
+
+    .timeline-grid::before {
+      content: '';
+      position: absolute;
+      top: 42px;
+      left: 4%;
+      right: 4%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--primary), var(--accent), var(--primary), transparent);
+      opacity: 0.55;
+      z-index: 0;
     }
 
     .time-card {
       background: var(--bg-card);
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 24px 20px;
+      border-radius: 24px;
+      padding: 26px 22px;
       position: relative;
-      transition: all 0.3s ease;
+      z-index: 2;
+      transition: all 0.35s ease;
     }
 
     .time-card:hover {
-      transform: translateY(-6px);
-      border-color: var(--primary);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+      transform: translateY(-8px);
+      border-color: var(--border-strong);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.65), 0 0 28px var(--primary-glow);
+    }
+
+    .time-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 18px var(--primary-glow);
+      margin-bottom: 14px;
+      position: relative;
+    }
+
+    .time-dot::after {
+      content: '';
+      position: absolute;
+      inset: -5px;
+      border-radius: 50%;
+      border: 1px solid var(--primary);
+      opacity: 0.5;
+      animation: pulseDot 2s infinite;
     }
 
     .time-year {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 1.45rem;
+      font-size: 1.55rem;
       font-weight: 900;
-      color: var(--primary);
+      background: var(--gradient-hero);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
       margin-bottom: 8px;
     }
 
     .time-card h3 {
-      font-size: 1.06rem;
+      font-size: 1.08rem;
       font-weight: 800;
       margin-bottom: 8px;
     }
@@ -1423,70 +1904,72 @@
       color: var(--text-muted);
     }
 
-    /* =========================================
-       ARTICLES / BLOG CARDS + MODAL
-       ========================================= */
+    /* ==========================================================
+       ARTICLES & GLASS MODAL
+       ========================================================== */
     .articles-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      gap: 24px;
     }
 
     .article-card {
       background: var(--bg-card);
-      backdrop-filter: blur(14px);
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border);
-      border-radius: 24px;
+      border-radius: 26px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: all 0.35s ease;
+      transition: all 0.4s ease;
       cursor: pointer;
     }
 
     .article-card:hover {
-      transform: translateY(-7px);
+      transform: translateY(-8px);
       border-color: var(--border-strong);
-      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.65), 0 0 24px var(--primary-glow);
+      box-shadow: 0 26px 55px rgba(0, 0, 0, 0.7), 0 0 30px var(--primary-glow);
     }
 
     .article-cover {
-      height: 155px;
+      height: 168px;
       padding: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       position: relative;
       overflow: hidden;
-      background: linear-gradient(135deg, rgba(245, 197, 66, 0.22), rgba(255, 42, 75, 0.22));
+      background: linear-gradient(135deg, var(--aurora-1), var(--aurora-2));
     }
 
-    [data-theme="cyber"] .article-cover {
-      background: linear-gradient(135deg, rgba(0, 240, 255, 0.22), rgba(168, 85, 247, 0.25));
-    }
-
-    .article-cover i.bg-ic {
+    .article-cover .bg-ic {
       position: absolute;
       left: -12px;
-      bottom: -18px;
-      font-size: 6.5rem;
-      opacity: 0.14;
+      bottom: -16px;
+      width: 112px;
+      height: 112px;
+      opacity: 0.16;
       color: #fff;
+      transition: transform 0.5s ease;
+    }
+
+    .article-card:hover .article-cover .bg-ic {
+      transform: scale(1.14) rotate(8deg);
     }
 
     .article-cat {
       align-self: flex-start;
-      padding: 4px 12px;
+      padding: 5px 13px;
       border-radius: 999px;
-      background: rgba(5, 5, 8, 0.72);
+      background: rgba(5, 5, 8, 0.74);
       border: 1px solid var(--border);
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       font-weight: 800;
       color: var(--primary-bright);
     }
 
     .article-body {
-      padding: 22px;
+      padding: 24px;
       flex: 1;
       display: flex;
       flex-direction: column;
@@ -1494,41 +1977,43 @@
     }
 
     .article-body h3 {
-      font-size: 1.1rem;
+      font-size: 1.12rem;
       font-weight: 800;
       margin-bottom: 10px;
-      line-height: 1.45;
+      line-height: 1.48;
     }
 
     .article-body p {
       font-size: 0.88rem;
       color: var(--text-muted);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .read-more {
-      color: var(--primary);
+      color: var(--primary-bright);
       font-weight: 800;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
+      transition: gap 0.25s ease;
     }
 
-    /* Article Modal */
+    .article-card:hover .read-more { gap: 13px; }
+
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 10000;
-      background: rgba(3, 4, 8, 0.84);
-      backdrop-filter: blur(12px);
+      background: rgba(3, 4, 9, 0.86);
+      backdrop-filter: blur(14px);
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 20px;
       opacity: 0;
       visibility: hidden;
-      transition: all 0.3s ease;
+      transition: all 0.32s ease;
     }
 
     .modal-backdrop.open {
@@ -1538,59 +2023,61 @@
 
     .modal-box {
       width: 100%;
-      max-width: 720px;
-      max-height: 85vh;
+      max-width: 740px;
+      max-height: 86vh;
       overflow-y: auto;
-      background: #0b0d17;
+      background: #0a0c16;
       border: 1.5px solid var(--border-strong);
-      border-radius: 26px;
-      padding: 30px;
+      border-radius: 28px;
+      padding: 32px;
       position: relative;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85), 0 0 40px var(--primary-glow);
-      transform: scale(0.94);
-      transition: transform 0.3s ease;
+      box-shadow: 0 35px 90px rgba(0, 0, 0, 0.88), 0 0 48px var(--primary-glow);
+      transform: scale(0.93) translateY(16px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    .modal-backdrop.open .modal-box {
-      transform: scale(1);
-    }
+    .modal-backdrop.open .modal-box { transform: scale(1) translateY(0); }
 
     .modal-close {
       position: absolute;
       top: 18px;
       left: 18px;
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 12px;
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.06);
       color: #fff;
       cursor: pointer;
-      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+      font-size: 1.15rem;
+      transition: all 0.25s ease;
     }
 
     .modal-close:hover {
       background: var(--accent);
       border-color: transparent;
+      transform: rotate(90deg);
     }
 
     .modal-content-body h4 {
       color: var(--primary-bright);
-      margin: 16px 0 6px;
-      font-size: 1.05rem;
+      margin: 18px 0 6px;
+      font-size: 1.06rem;
     }
 
     .modal-content-body p {
       color: #cbd5e1;
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       margin-bottom: 10px;
     }
 
-    /* =========================================
+    /* ==========================================================
        FAQ ACCORDION
-       ========================================= */
+       ========================================================== */
     .faq-list {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -1599,14 +2086,16 @@
 
     .faq-item {
       background: var(--bg-card);
+      backdrop-filter: blur(14px);
       border: 1px solid var(--border);
-      border-radius: 18px;
+      border-radius: 20px;
       overflow: hidden;
-      transition: border-color 0.3s ease;
+      transition: all 0.3s ease;
     }
 
     .faq-item.active {
       border-color: var(--border-strong);
+      box-shadow: 0 12px 34px rgba(0,0,0,0.45), 0 0 22px var(--primary-glow);
     }
 
     .faq-q {
@@ -1615,146 +2104,169 @@
       border: none;
       color: #fff;
       font-family: 'Cairo', sans-serif;
-      font-size: 1rem;
+      font-size: 1.02rem;
       font-weight: 800;
-      padding: 18px 22px;
+      padding: 20px 24px;
       text-align: right;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
     }
 
-    .faq-q i {
+    .faq-q .ic {
       color: var(--primary);
-      transition: transform 0.3s ease;
+      transition: transform 0.32s ease;
     }
 
-    .faq-item.active .faq-q i {
-      transform: rotate(180deg);
-    }
+    .faq-item.active .faq-q .ic { transform: rotate(180deg); }
 
     .faq-a {
       max-height: 0;
       overflow: hidden;
-      transition: max-height 0.35s ease, padding 0.35s ease;
-      padding: 0 22px;
-      color: var(--text-muted);
-      font-size: 0.92rem;
+      transition: max-height 0.38s ease, padding 0.35s ease;
+      padding: 0 24px;
+      color: var(--text-soft);
+      font-size: 0.94rem;
     }
 
     .faq-item.active .faq-a {
       max-height: 260px;
-      padding: 0 22px 18px;
+      padding: 0 24px 20px;
     }
 
-    /* =========================================
-       MEGA CTA BANNER
-       ========================================= */
+    /* ==========================================================
+       ULTRA-LUXURY MEGA CTA BANNER
+       ========================================================== */
     .mega-cta {
-      background: linear-gradient(135deg, rgba(245, 197, 66, 0.14), rgba(255, 42, 75, 0.14));
+      background: linear-gradient(135deg, var(--aurora-1), rgba(10, 11, 18, 0.92), var(--aurora-2));
       border: 1.5px solid var(--border-strong);
-      border-radius: 32px;
-      padding: 54px 32px;
+      border-radius: 34px;
+      padding: 60px 34px;
       text-align: center;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 24px 65px rgba(0, 0, 0, 0.65), 0 0 40px var(--primary-glow);
+      box-shadow: 0 30px 75px rgba(0, 0, 0, 0.72), 0 0 50px var(--primary-glow);
+    }
+
+    .mega-cta::before {
+      content: '';
+      position: absolute;
+      inset: -40%;
+      background: conic-gradient(from 0deg, transparent, var(--primary-glow), transparent, var(--accent-glow), transparent);
+      animation: spin 16s linear infinite;
+      opacity: 0.25;
+      pointer-events: none;
+    }
+
+    .mega-cta-inner { position: relative; z-index: 2; }
+
+    .phone-highlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(5, 5, 9, 0.8);
+      border: 1px solid var(--border-strong);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--primary-bright);
+      margin-bottom: 24px;
+      direction: ltr;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .phone-highlight:hover {
+      transform: scale(1.04);
+      box-shadow: 0 0 24px var(--primary-glow);
     }
 
     .mega-cta h2 {
-      font-size: clamp(1.6rem, 3.4vw, 2.55rem);
+      font-size: clamp(1.7rem, 3.6vw, 2.7rem);
       font-weight: 900;
       margin-bottom: 14px;
     }
 
     .mega-cta p {
       color: #e2e8f0;
-      max-width: 640px;
-      margin: 0 auto 28px;
-      font-size: 1.02rem;
+      max-width: 660px;
+      margin: 0 auto 30px;
+      font-size: 1.04rem;
     }
 
-    .phone-highlight {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 20px;
-      border-radius: 999px;
-      background: rgba(5, 5, 8, 0.72);
-      border: 1px solid var(--border);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--primary-bright);
-      margin-bottom: 22px;
-      direction: ltr;
-    }
-
-    /* =========================================
+    /* ==========================================================
        FOOTER
-       ========================================= */
+       ========================================================== */
     footer {
       border-top: 1px solid var(--border);
-      background: rgba(5, 5, 9, 0.92);
-      backdrop-filter: blur(16px);
-      padding: 55px 0 95px;
+      background: rgba(4, 5, 9, 0.94);
+      backdrop-filter: blur(18px);
+      padding: 60px 0 98px;
     }
 
     .footer-grid {
       display: grid;
       grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 32px;
-      margin-bottom: 36px;
+      gap: 34px;
+      margin-bottom: 38px;
     }
 
     .footer-col h4 {
       color: var(--primary-bright);
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       font-weight: 800;
-      margin-bottom: 14px;
+      margin-bottom: 15px;
     }
 
     .footer-links {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 9px;
     }
 
     .footer-links a {
       text-decoration: none;
       color: var(--text-muted);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       transition: color 0.25s ease, padding-right 0.25s ease;
     }
 
     .footer-links a:hover {
-      color: var(--primary);
-      padding-right: 6px;
+      color: var(--primary-bright);
+      padding-right: 7px;
     }
 
     .footer-bottom {
       border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding-top: 22px;
+      padding-top: 24px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
     }
 
     .dev-credit {
       color: var(--primary-bright);
       font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
     }
 
-    /* =========================================
-       FLOATING WHATSAPP + MOBILE STICKY BAR
-       ========================================= */
+    /* ==========================================================
+       FLOATING CONTROLS & TOAST
+       ========================================================== */
     .floating-wa {
       position: fixed;
       bottom: 24px;
@@ -1763,20 +2275,18 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 13px 20px;
+      padding: 13px 22px;
       border-radius: 999px;
       background: linear-gradient(135deg, #25d366, #128c7e);
       color: #fff;
       font-weight: 900;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       text-decoration: none;
-      box-shadow: 0 12px 35px rgba(37, 211, 102, 0.55);
-      animation: waBounce 2.8s ease-in-out infinite;
+      box-shadow: 0 14px 38px rgba(37, 211, 102, 0.58);
+      animation: waBounce 3s ease-in-out infinite;
     }
 
-    .floating-wa i {
-      font-size: 1.45rem;
-    }
+    .floating-wa .ic { font-size: 1.35rem; }
 
     .mobile-sticky-wa {
       display: none;
@@ -1786,12 +2296,11 @@
       right: 0;
       z-index: 995;
       padding: 10px 14px;
-      background: rgba(6, 7, 13, 0.92);
-      backdrop-filter: blur(18px);
+      background: rgba(6, 7, 13, 0.94);
+      backdrop-filter: blur(20px);
       border-top: 1px solid var(--border-strong);
       gap: 10px;
       align-items: center;
-      justify-content: space-between;
     }
 
     .mobile-sticky-wa a {
@@ -1802,7 +2311,7 @@
       gap: 9px;
       padding: 12px;
       border-radius: 14px;
-      background: linear-gradient(135deg, #25d366, #16a34a);
+      background: linear-gradient(135deg, #25d366, #15803d);
       color: #fff;
       font-weight: 900;
       font-size: 0.95rem;
@@ -1815,63 +2324,106 @@
       bottom: 24px;
       right: 24px;
       z-index: 990;
-      width: 46px;
-      height: 46px;
-      border-radius: 14px;
-      background: rgba(12, 14, 24, 0.85);
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: rgba(10, 12, 22, 0.88);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border-strong);
       color: var(--primary);
       cursor: pointer;
       display: grid;
       place-items: center;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       opacity: 0;
       pointer-events: none;
       transition: all 0.3s ease;
     }
 
-    .scroll-top-btn.show {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
+    .scroll-top-btn.show { opacity: 1; pointer-events: auto; }
     .scroll-top-btn:hover {
       background: var(--primary);
       color: #050508;
       transform: translateY(-4px);
+      box-shadow: 0 0 22px var(--primary-glow);
     }
 
-    /* =========================================
-       SCROLL REVEAL ANIMATION CLASSES
-       ========================================= */
+    .luxury-toast {
+      position: fixed;
+      top: 90px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-18px);
+      z-index: 10005;
+      background: rgba(10, 12, 22, 0.94);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border-strong);
+      color: var(--primary-bright);
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.75), 0 0 26px var(--primary-glow);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .luxury-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
     .reveal {
       opacity: 0;
-      transform: translateY(34px);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(36px) scale(0.985);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .reveal.visible {
       opacity: 1;
-      transform: translateY(0);
+      transform: translateY(0) scale(1);
     }
 
-    /* =========================================
+    /* ==========================================================
        KEYFRAMES
-       ========================================= */
+       ========================================================== */
     @keyframes spin { to { transform: rotate(360deg); } }
     @keyframes spinReverse { to { transform: rotate(-360deg); } }
+    @keyframes gyroX {
+      0% { transform: rotateX(65deg) rotateZ(0deg); }
+      100% { transform: rotateX(65deg) rotateZ(360deg); }
+    }
+    @keyframes gyroY {
+      0% { transform: rotateY(65deg) rotateZ(0deg); }
+      100% { transform: rotateY(65deg) rotateZ(-360deg); }
+    }
+    @keyframes foilShift {
+      0% { background-position: 0% center; }
+      100% { background-position: 240% center; }
+    }
+    @keyframes driftAurora {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(45px, -35px) scale(1.12); }
+    }
+    @keyframes scanlineMove {
+      0% { transform: translateY(-100%); }
+      100% { transform: translateY(300%); }
+    }
     @keyframes floatY {
       0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
+      50% { transform: translateY(-11px); }
+    }
+    @keyframes pulseOrb {
+      0%, 100% { transform: scale(0.95); opacity: 0.72; }
+      50% { transform: scale(1.08); opacity: 1; }
     }
     @keyframes blink { 50% { opacity: 0; } }
     @keyframes pulseDot {
       0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.35); opacity: 0.65; }
-    }
-    @keyframes pulseText {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.55; }
     }
     @keyframes shineSweep {
       0% { left: -120%; }
@@ -1881,14 +2433,18 @@
       0% { transform: translateX(0); }
       100% { transform: translateX(50%); }
     }
+    @keyframes marqueeScrollReverse {
+      0% { transform: translateX(50%); }
+      100% { transform: translateX(0); }
+    }
     @keyframes waBounce {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-6px); }
     }
 
-    /* =========================================
-       RESPONSIVE DESIGN (MOBILE FIRST LUXURY)
-       ========================================= */
+    /* ==========================================================
+       RESPONSIVE DESIGN
+       ========================================================== */
     @media (max-width: 1024px) {
       .hero-grid { grid-template-columns: 1fr; text-align: center; }
       .hero-desc, .code-terminal { margin-left: auto; margin-right: auto; }
@@ -1896,56 +2452,73 @@
       .services-grid, .results-grid, .articles-grid { grid-template-columns: repeat(2, 1fr); }
       .builder-grid { grid-template-columns: 1fr; }
       .stats-grid, .timeline-grid { grid-template-columns: repeat(2, 1fr); }
+      .timeline-grid::before { display: none; }
       .footer-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 768px) {
-      section { padding: 66px 0; }
+      section { padding: 68px 0; }
       .nav-links, .btn-wa-mini { display: none; }
       .menu-toggle { display: flex; }
-      .hero { padding-top: 105px; }
-      .hud-stage { width: 290px; height: 290px; }
+      .hero { padding-top: 108px; }
+      .hud-stage { width: 300px; height: 300px; }
       .float-chip { padding: 7px 10px; border-radius: 12px; }
       .float-chip strong { font-size: 0.78rem; }
-      .float-chip small { font-size: 0.65rem; }
-      .chip-1 { right: -6px; top: -4px; }
+      .float-chip small { font-size: 0.64rem; }
+      .chip-1 { right: -6px; top: -6px; }
       .chip-2 { right: -10px; bottom: 8px; }
-      .chip-3 { left: -10px; top: 34px; }
-      .chip-4 { left: -6px; bottom: -4px; }
+      .chip-3 { left: -10px; top: 32px; }
+      .chip-4 { left: -6px; bottom: -6px; }
       .services-grid, .results-grid, .articles-grid { grid-template-columns: 1fr; }
-      .builder-box { padding: 22px 16px; }
+      .builder-box { padding: 24px 16px; }
       .builder-inputs { grid-template-columns: 1fr; }
       .floating-wa { display: none; }
       .mobile-sticky-wa { display: flex; }
       .scroll-top-btn { bottom: 78px; right: 14px; }
+      .cursor-aura { display: none; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Cinematic Preloader -->
+  <!-- Cinematic Luxury Preloader -->
   <div id="preloader">
-    <div class="loader-hud">
+    <div class="loader-orb-wrap">
+      <div class="loader-ring"></div>
       <div class="loader-ring"></div>
       <div class="loader-ring"></div>
       <div class="loader-core">TM</div>
     </div>
-    <div class="loader-text">TARGET MEDIA // SINCE 2017</div>
+    <div class="loader-progress-wrap">
+      <div class="loader-progress-bar" id="loaderBar"></div>
+    </div>
+    <div class="loader-meta">
+      <span>TARGET MEDIA // EST. 2017</span>
+      <span id="loaderPct">0%</span>
+    </div>
   </div>
 
-  <!-- Scroll Progress Neon Beam -->
+  <!-- Scroll Progress Laser -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Interactive 3D Stars & Neural Constellation Canvas -->
-  <canvas id="space-canvas"></canvas>
-  <div class="tech-grid-bg"></div>
-  <div class="ambient-orbs">
-    <div class="orb orb-1" data-parallax="0.18"></div>
-    <div class="orb orb-2" data-parallax="-0.15"></div>
-    <div class="orb orb-3" data-parallax="0.12"></div>
+  <!-- Toast Notification -->
+  <div class="luxury-toast" id="luxuryToast">
+    <span class="ic" data-ic="sparkles"></span>
+    <span id="toastText">تم التحديث بنجاح</span>
   </div>
 
-  <!-- Navbar -->
+  <!-- Interactive 3D Nebula, Stars, Constellations & Click Burst Canvas -->
+  <canvas id="space-canvas"></canvas>
+  <div class="tech-grid-bg"></div>
+  <div class="noise-overlay"></div>
+  <div class="cursor-aura" id="cursorAura"></div>
+  <div class="ambient-aurora">
+    <div class="aurora-blob aurora-1" data-parallax="0.16"></div>
+    <div class="aurora-blob aurora-2" data-parallax="-0.14"></div>
+    <div class="aurora-blob aurora-3" data-parallax="0.11"></div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
   <header class="navbar" id="navbar">
     <a href="#home" class="brand">
       <div class="brand-emblem">
@@ -1958,7 +2531,7 @@
           <path d="M52 48L78 22M78 22H65M78 22V35" stroke="#ff2a4b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
           <defs>
             <linearGradient id="g1" x1="0" y1="0" x2="100" y2="100">
-              <stop offset="0%" stop-color="#ffe89e" />
+              <stop offset="0%" stop-color="#fff0b3" />
               <stop offset="100%" stop-color="#f5c542" />
             </linearGradient>
             <linearGradient id="g2" x1="0" y1="100" x2="100" y2="0">
@@ -1974,37 +2547,42 @@
       </div>
     </a>
 
-    <ul class="nav-links">
-      <li><a href="#home">الرئيسية</a></li>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">الرئيسية</a></li>
       <li><a href="#services">الخدمات</a></li>
       <li><a href="#results">النتائج</a></li>
       <li><a href="#builder">صمّم طلبك</a></li>
+      <li><a href="#journey">مسيرتنا</a></li>
       <li><a href="#articles">مقالات</a></li>
       <li><a href="#faq">الأسئلة</a></li>
     </ul>
 
     <div class="nav-actions">
-      <button class="theme-btn" id="themeToggle" title="تبديل المظهر (ذهبي / سيبراني)">
-        <i class="fa-solid fa-wand-magic-sparkles"></i>
+      <button type="button" class="icon-btn" id="soundToggle" title="تشغيل/إيقاف مؤثرات الصوت التفاعلية" aria-label="الصوت">
+        <span class="ic" data-ic="vol-off"></span>
+      </button>
+      <button type="button" class="icon-btn" id="themeToggle" title="تبديل المظهر الفاخر (ذهبي / سيبراني / زمردي)" aria-label="تبديل المظهر">
+        <span class="ic" data-ic="sparkles"></span>
       </button>
       <a class="btn-wa-mini" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85%20%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9" target="_blank" rel="noopener">
-        <i class="fa-brands fa-whatsapp"></i>
+        <span class="ic" data-ic="whatsapp"></span>
         <span>واتساب فوري</span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
-        <i class="fa-solid fa-bars"></i>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="القائمة">
+        <span class="ic" data-ic="menu"></span>
       </button>
     </div>
   </header>
 
   <!-- Mobile Dropdown Menu -->
   <nav class="mobile-menu" id="mobileMenu">
-    <a href="#home"><span>الرئيسية</span><i class="fa-solid fa-chevron-left"></i></a>
-    <a href="#services"><span>الخدمات البرمجية والإعلانية</span><i class="fa-solid fa-chevron-left"></i></a>
-    <a href="#results"><span>قصص النجاح والنتائج</span><i class="fa-solid fa-chevron-left"></i></a>
-    <a href="#builder"><span>صمّم طلبك الآن</span><i class="fa-solid fa-chevron-left"></i></a>
-    <a href="#articles"><span>مقالات ونصائح النجاح</span><i class="fa-solid fa-chevron-left"></i></a>
-    <a href="#faq"><span>الأسئلة الشائعة</span><i class="fa-solid fa-chevron-left"></i></a>
+    <a href="#home"><span>الرئيسية</span><span class="ic" data-ic="chev-left"></span></a>
+    <a href="#services"><span>الخدمات البرمجية والإعلانية</span><span class="ic" data-ic="chev-left"></span></a>
+    <a href="#results"><span>قصص النجاح والنتائج</span><span class="ic" data-ic="chev-left"></span></a>
+    <a href="#builder"><span>صمّم طلبك الآن</span><span class="ic" data-ic="chev-left"></span></a>
+    <a href="#journey"><span>مسيرتنا منذ 2017</span><span class="ic" data-ic="chev-left"></span></a>
+    <a href="#articles"><span>مقالات ونصائح النجاح</span><span class="ic" data-ic="chev-left"></span></a>
+    <a href="#faq"><span>الأسئلة الشائعة</span><span class="ic" data-ic="chev-left"></span></a>
   </nav>
 
   <main class="page-content">
@@ -2021,71 +2599,83 @@
 
             <h1 class="hero-title">
               نُحوّل فكرتك وصفحتك إلى
-              <span class="gradient-text">إمبراطورية رقمية ومبيعات يومية</span>
+              <span class="foil-text">إمبراطورية رقمية ومبيعات يومية</span>
             </h1>
 
             <p class="hero-desc">
-              في <strong>تاركت ميديا (Target Media)</strong> نجمع بين قوة <strong>البرمجة الاحترافية</strong> وذكاء <strong>الترويج والإعلانات الممولة</strong>: تصميم مواقع ومتاجر وتطبيقات، برمجة بوتات ذكية، حملات إعلانية عالية التحويل، رشق آمن، ودعم مشاهير على كافة منصات السوشيال ميديا.
+              في <strong>تاركت ميديا (Target Media)</strong> نجمع بين هيبة <strong>البرمجة الاحترافية</strong> وذكاء <strong>الترويج والإعلانات الممولة</strong>: تصميم مواقع ومتاجر وتطبيقات فخمة، برمجة بوتات ذكية، حملات إعلانية عالية التحويل، رشق آمن، ودعم مشاهير على كافة المنصات.
             </p>
 
-            <!-- Live Developer Terminal -->
+            <!-- Live Holographic Terminal -->
             <div class="code-terminal">
+              <div class="terminal-scanline"></div>
               <div class="terminal-header">
                 <div class="terminal-dots"><span></span><span></span><span></span></div>
-                <div class="terminal-tag">target_media_engine.js — LIVE</div>
+                <div class="terminal-status">
+                  <span>target_media_core.js</span>
+                  <span class="status-pill">● LIVE 99.9%</span>
+                </div>
               </div>
               <div class="terminal-line">
                 <span class="terminal-prefix">root@target-media:~$</span>
-                <span id="typedCommand"></span>
+                <span id="typedCommand">deploy.website("TargetMedia_Royal") // 200 OK</span>
                 <span class="cursor-blink"></span>
               </div>
             </div>
 
             <div class="hero-buttons">
-              <a class="btn-primary-wa" href="https://wa.me/9647802778851?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%AF%D8%AE%D9%84%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A2%D9%86" target="_blank" rel="noopener">
-                <i class="fa-brands fa-whatsapp"></i>
+              <a class="btn-primary-wa magnetic-btn" href="https://wa.me/9647802778851?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%AF%D8%AE%D9%84%D8%AA%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A2%D9%86" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span>
                 <span>اطلب خدمتك الآن عبر واتساب</span>
               </a>
-              <a class="btn-gold-outline" href="#builder">
-                <i class="fa-solid fa-sliders"></i>
-                <span>صمّم باقتك بنفسك</span>
+              <a class="btn-luxury-border magnetic-btn" href="#builder">
+                <span class="btn-luxury-inner">
+                  <span class="ic" data-ic="sliders"></span>
+                  <span>صمّم باقتك بنفسك</span>
+                </span>
               </a>
             </div>
 
             <div class="hero-trust">
-              <span><i class="fa-solid fa-shield-halved"></i> ضمان جودة وموثوقية منذ 2017</span>
-              <span><i class="fa-solid fa-bolt"></i> تنفيذ سريع ودعم فني مستمر</span>
-              <span><i class="fa-solid fa-earth-asia"></i> خدماتنا للعراق وكل الدول العربية</span>
+              <span><span class="ic" data-ic="shield"></span> ضمان جودة وموثوقية منذ 2017</span>
+              <span><span class="ic" data-ic="bolt"></span> تنفيذ سريع ودعم فني مستمر</span>
+              <span><span class="ic" data-ic="globe"></span> العراق وجميع الدول العربية</span>
             </div>
           </div>
 
-          <!-- 3D Interactive HUD Visual -->
+          <!-- 3D Gyroscopic Hologram Core -->
           <div class="hero-visual">
             <div class="hud-stage" id="hudStage">
-              <div class="hud-circle hud-c1"></div>
-              <div class="hud-circle hud-c2"></div>
-              <div class="hud-circle hud-c3">
-                <svg class="hud-logo-big" viewBox="0 0 100 100" fill="none">
-                  <circle cx="50" cy="50" r="44" stroke="#f5c542" stroke-width="2.5" stroke-dasharray="10 6" />
-                  <circle cx="50" cy="50" r="30" stroke="#ff2a4b" stroke-width="2" />
-                  <circle cx="50" cy="50" r="12" fill="rgba(255,42,75,0.25)" stroke="#ff2a4b" stroke-width="2.5" />
-                  <path d="M27 32H62M44 32V72" stroke="#ffe89e" stroke-width="7.5" stroke-linecap="round" />
-                  <path d="M51 49L80 20M80 20H66M80 20V34" stroke="#ff2a4b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-                <div class="hud-brand-name">TARGET MEDIA</div>
-                <div class="hud-since">EST. 2017 • PRO</div>
+              <div class="hud-aura-glow"></div>
+              <div class="hud-orbit hud-orbit-1"></div>
+              <div class="hud-orbit hud-orbit-2"></div>
+              <div class="hud-orbit hud-gyro-x"></div>
+              <div class="hud-orbit hud-gyro-y"></div>
+
+              <div class="hud-core">
+                <div class="hud-core-content">
+                  <svg class="hud-logo-big" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="44" stroke="#f5c542" stroke-width="2.5" stroke-dasharray="10 6" />
+                    <circle cx="50" cy="50" r="30" stroke="#ff2a4b" stroke-width="2" />
+                    <circle cx="50" cy="50" r="12" fill="rgba(255,42,75,0.28)" stroke="#ff2a4b" stroke-width="2.5" />
+                    <path d="M27 32H62M44 32V72" stroke="#fff0b3" stroke-width="7.5" stroke-linecap="round" />
+                    <path d="M51 49L80 20M80 20H66M80 20V34" stroke="#ff2a4b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <div class="hud-brand-name">TARGET MEDIA</div>
+                  <div class="hud-since">EST. 2017 • ROYAL PRO</div>
+                </div>
               </div>
 
               <div class="float-chip chip-1">
-                <i class="fa-solid fa-code"></i>
+                <div class="chip-icon-box"><span class="ic" data-ic="code"></span></div>
                 <div>
                   <strong>مواقع وتطبيقات</strong>
-                  <small>كود سريع وفخم 100%</small>
+                  <small>فخامة وسرعة 100%</small>
                 </div>
               </div>
 
               <div class="float-chip chip-2">
-                <i class="fa-solid fa-bullseye"></i>
+                <div class="chip-icon-box"><span class="ic" data-ic="target"></span></div>
                 <div>
                   <strong>ترويج وإعلانات</strong>
                   <small>استهداف زبائن حقيقيين</small>
@@ -2093,7 +2683,7 @@
               </div>
 
               <div class="float-chip chip-3">
-                <i class="fa-solid fa-rocket"></i>
+                <div class="chip-icon-box"><span class="ic" data-ic="rocket"></span></div>
                 <div>
                   <strong>رشق وترند</strong>
                   <small>إنستا • تيك توك • تلي</small>
@@ -2101,7 +2691,7 @@
               </div>
 
               <div class="float-chip chip-4">
-                <i class="fa-solid fa-crown"></i>
+                <div class="chip-icon-box"><span class="ic" data-ic="crown"></span></div>
                 <div>
                   <strong>دعم مشاهير</strong>
                   <small>انتشار وضجة إعلامية</small>
@@ -2113,30 +2703,48 @@
       </div>
     </section>
 
-    <!-- ================= PLATFORMS MARQUEE ================= -->
-    <div class="marquee-wrap" aria-label="المنصات المدعومة">
+    <!-- ================= DUAL LUXURY MARQUEE ================= -->
+    <div class="marquee-section" aria-label="المنصات والمميزات المدعومة">
       <div class="marquee-track">
-        <div class="plat-pill"><i class="fa-brands fa-instagram"></i> إنستغرام Instagram</div>
-        <div class="plat-pill"><i class="fa-brands fa-facebook"></i> فيسبوك Facebook</div>
-        <div class="plat-pill"><i class="fa-brands fa-tiktok"></i> تيك توك TikTok</div>
-        <div class="plat-pill"><i class="fa-brands fa-telegram"></i> تليجرام Telegram</div>
-        <div class="plat-pill"><i class="fa-brands fa-youtube"></i> يوتيوب YouTube</div>
-        <div class="plat-pill"><i class="fa-brands fa-snapchat"></i> سناب شات Snapchat</div>
-        <div class="plat-pill"><i class="fa-brands fa-whatsapp"></i> واتساب أعمال</div>
-        <div class="plat-pill"><i class="fa-solid fa-globe"></i> مواقع ومتاجر ويب</div>
-        <div class="plat-pill"><i class="fa-brands fa-android"></i> تطبيقات Android & iOS</div>
-        <div class="plat-pill"><i class="fa-solid fa-robot"></i> بوتات وأنظمة AI</div>
-        <!-- Duplicate for seamless loop -->
-        <div class="plat-pill"><i class="fa-brands fa-instagram"></i> إنستغرام Instagram</div>
-        <div class="plat-pill"><i class="fa-brands fa-facebook"></i> فيسبوك Facebook</div>
-        <div class="plat-pill"><i class="fa-brands fa-tiktok"></i> تيك توك TikTok</div>
-        <div class="plat-pill"><i class="fa-brands fa-telegram"></i> تليجرام Telegram</div>
-        <div class="plat-pill"><i class="fa-brands fa-youtube"></i> يوتيوب YouTube</div>
-        <div class="plat-pill"><i class="fa-brands fa-snapchat"></i> سناب شات Snapchat</div>
-        <div class="plat-pill"><i class="fa-brands fa-whatsapp"></i> واتساب أعمال</div>
-        <div class="plat-pill"><i class="fa-solid fa-globe"></i> مواقع ومتاجر ويب</div>
-        <div class="plat-pill"><i class="fa-brands fa-android"></i> تطبيقات Android & iOS</div>
-        <div class="plat-pill"><i class="fa-solid fa-robot"></i> بوتات وأنظمة AI</div>
+        <div class="plat-pill"><span class="ic" data-ic="camera"></span> إنستغرام Instagram</div>
+        <div class="plat-pill"><span class="ic" data-ic="share"></span> فيسبوك Facebook</div>
+        <div class="plat-pill"><span class="ic" data-ic="video"></span> تيك توك TikTok</div>
+        <div class="plat-pill"><span class="ic" data-ic="send"></span> تليجرام Telegram</div>
+        <div class="plat-pill"><span class="ic" data-ic="play"></span> يوتيوب YouTube</div>
+        <div class="plat-pill"><span class="ic" data-ic="sparkles"></span> سناب شات Snapchat</div>
+        <div class="plat-pill"><span class="ic" data-ic="whatsapp"></span> واتساب أعمال</div>
+        <div class="plat-pill"><span class="ic" data-ic="globe"></span> مواقع ومتاجر ويب</div>
+        <div class="plat-pill"><span class="ic" data-ic="phone-app"></span> تطبيقات Android & iOS</div>
+        <div class="plat-pill"><span class="ic" data-ic="bot"></span> بوتات وأنظمة AI</div>
+        <!-- Duplicate -->
+        <div class="plat-pill"><span class="ic" data-ic="camera"></span> إنستغرام Instagram</div>
+        <div class="plat-pill"><span class="ic" data-ic="share"></span> فيسبوك Facebook</div>
+        <div class="plat-pill"><span class="ic" data-ic="video"></span> تيك توك TikTok</div>
+        <div class="plat-pill"><span class="ic" data-ic="send"></span> تليجرام Telegram</div>
+        <div class="plat-pill"><span class="ic" data-ic="play"></span> يوتيوب YouTube</div>
+        <div class="plat-pill"><span class="ic" data-ic="sparkles"></span> سناب شات Snapchat</div>
+        <div class="plat-pill"><span class="ic" data-ic="whatsapp"></span> واتساب أعمال</div>
+        <div class="plat-pill"><span class="ic" data-ic="globe"></span> مواقع ومتاجر ويب</div>
+        <div class="plat-pill"><span class="ic" data-ic="phone-app"></span> تطبيقات Android & iOS</div>
+        <div class="plat-pill"><span class="ic" data-ic="bot"></span> بوتات وأنظمة AI</div>
+      </div>
+
+      <div class="marquee-track reverse">
+        <div class="plat-pill subtle"><span class="ic" data-ic="gem"></span> واجهات فاخرة تخطف الأنظار</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="bolt"></span> سرعة تحميل فائقة</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="target"></span> استهداف جغرافي دقيق</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="shield"></span> أمان وثبات 100%</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="fire"></span> تصدّر الإكسبلور والترند</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="award"></span> دعم فني متواصل 24/7</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="chart"></span> تقارير نمو ومبيعات يومية</div>
+        <!-- Duplicate -->
+        <div class="plat-pill subtle"><span class="ic" data-ic="gem"></span> واجهات فاخرة تخطف الأنظار</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="bolt"></span> سرعة تحميل فائقة</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="target"></span> استهداف جغرافي دقيق</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="shield"></span> أمان وثبات 100%</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="fire"></span> تصدّر الإكسبلور والترند</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="award"></span> دعم فني متواصل 24/7</div>
+        <div class="plat-pill subtle"><span class="ic" data-ic="chart"></span> تقارير نمو ومبيعات يومية</div>
       </div>
     </div>
 
@@ -2145,22 +2753,22 @@
       <div class="container">
         <div class="stats-grid reveal">
           <div class="stat-card">
-            <div class="stat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div class="stat-icon"><span class="ic" data-ic="calendar"></span></div>
             <div class="stat-num" data-target="2017" data-prefix="">2017</div>
             <div class="stat-label">نعمل بثقة وخبرة متواصلة منذ</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon"><i class="fa-solid fa-bullhorn"></i></div>
+            <div class="stat-icon"><span class="ic" data-ic="megaphone"></span></div>
             <div class="stat-num" data-target="3200" data-prefix="+">0</div>
             <div class="stat-label">حملة ترويج وإعلان ناجحة</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="stat-icon"><span class="ic" data-ic="code"></span></div>
             <div class="stat-num" data-target="540" data-prefix="+">0</div>
             <div class="stat-label">موقع ومتجر وتطبيق وبوت برمجي</div>
           </div>
           <div class="stat-card">
-            <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+            <div class="stat-icon"><span class="ic" data-ic="star"></span></div>
             <div class="stat-num" data-target="99" data-prefix="%" data-suffix-left="true">0</div>
             <div class="stat-label">نسبة رضا العملاء وتكرار التعامل</div>
           </div>
@@ -2172,16 +2780,16 @@
     <section id="services">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-tag"><i class="fa-solid fa-layer-group"></i> منظومة خدمات متكاملة</div>
+          <div class="sec-tag"><span class="ic" data-ic="layers"></span> منظومة خدمات متكاملة</div>
           <h2 class="sec-title">كل ما تحتاجه في <span>البرمجة والترويج والسوشيال ميديا</span> بمكان واحد</h2>
-          <p class="sec-sub">ننفذ مشروعك من الصفر حتى القمة بتقنيات حديثة، واجهات تخطف الأنظار، وخطط إعلانية مدروسة تجلب لك زبائن فعليين.</p>
+          <p class="sec-sub">ننفذ مشروعك من الصفر حتى القمة بتقنيات حديثة، واجهات تخطف الأنظار، وخطط إعلانية مدروسة تجلب لك زبائن فعليين. يمكنك إضافة أي خدمة مباشرة إلى منشئ الطلب بضغطة زر.</p>
         </div>
 
         <div class="filter-tabs reveal">
-          <button class="filter-btn active" data-filter="all">الكل (9 خدمات)</button>
-          <button class="filter-btn" data-filter="dev">البرمجة والتطبيقات</button>
-          <button class="filter-btn" data-filter="ads">الترويج والإعلانات</button>
-          <button class="filter-btn" data-filter="social">السوشيال ميديا والرشق</button>
+          <button type="button" class="filter-btn active" data-filter="all">الكل (9 خدمات)</button>
+          <button type="button" class="filter-btn" data-filter="dev">البرمجة والتطبيقات</button>
+          <button type="button" class="filter-btn" data-filter="ads">الترويج والإعلانات</button>
+          <button type="button" class="filter-btn" data-filter="social">السوشيال ميديا والرشق</button>
         </div>
 
         <div class="services-grid">
@@ -2189,192 +2797,237 @@
           <article class="service-card tilt-card reveal" data-cat="dev">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="code"></span></div>
                 <span class="srv-badge">الأكثر طلباً</span>
               </div>
               <h3 class="srv-title">تجهيز وإنشاء المواقع الإلكترونية</h3>
               <p class="srv-desc">مواقع فخمة وسريعة بتأثيرات بصرية وحركية مبهرة تعكس هيبة مشروعك وترفع ثقة الزبائن بك فوراً.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> مواقع شركات، عيادات، مطاعم، ومشاريع شخصية</li>
-                <li><i class="fa-solid fa-check"></i> صفحات هبوط إعلانية (Landing Pages) لزيادة المبيعات</li>
-                <li><i class="fa-solid fa-check"></i> توافق 100% مع الموبايل وربط مباشر بالواتساب</li>
+                <li><span class="ic" data-ic="check"></span> مواقع شركات، عيادات، مطاعم، ومشاريع شخصية</li>
+                <li><span class="ic" data-ic="check"></span> صفحات هبوط إعلانية (Landing Pages) لزيادة المبيعات</li>
+                <li><span class="ic" data-ic="check"></span> توافق 100% مع الموبايل وربط مباشر بالواتساب</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%88%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> اطلب موقعك الآن
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%88%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> اطلب موقعك الآن
+              </a>
+              <button type="button" class="srv-add-btn added" data-bind-service="إنشاء موقع إلكتروني احترافي" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="check"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 2 -->
           <article class="service-card tilt-card reveal" data-cat="dev">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="phone-app"></span></div>
                 <span class="srv-badge">Android & iOS</span>
               </div>
               <h3 class="srv-title">برمجة تطبيقات الهواتف الذكية</h3>
               <p class="srv-desc">نحول فكرتك إلى تطبيق هاتف احترافي بسلاسة عالية وتصميم عصري مع لوحة تحكم كاملة لإدارة مستخدميك.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> تطبيقات متاجر، توصيل، حجوزات، وتعليم</li>
-                <li><i class="fa-solid fa-check"></i> إشعارات فورية ونظام عضويات آمن</li>
-                <li><i class="fa-solid fa-check"></i> تجهيز كامل للنشر وتحديثات مستمرة</li>
+                <li><span class="ic" data-ic="check"></span> تطبيقات متاجر، توصيل، حجوزات، وتعليم</li>
+                <li><span class="ic" data-ic="check"></span> إشعارات فورية ونظام عضويات آمن</li>
+                <li><span class="ic" data-ic="check"></span> تجهيز كامل للنشر وتحديثات مستمرة</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%87%D8%A7%D8%AA%D9%81" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> اطلب تطبيقك الآن
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%87%D8%A7%D8%AA%D9%81" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> اطلب تطبيقك الآن
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="برمجة تطبيق هاتف (Android/iOS)" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 3 -->
           <article class="service-card tilt-card reveal" data-cat="dev">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="cart"></span></div>
                 <span class="srv-badge">مبيعات 24/7</span>
               </div>
               <h3 class="srv-title">إنشاء المتاجر الإلكترونية المتكاملة</h3>
               <p class="srv-desc">متجر إلكتروني يبيع عنك طوال اليوم! عرض أنيق للمنتجات، سلة مشتريات ذكية، واستلام طلبات فوري على واتسابك.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> تصنيفات غير محدودة وبحث فوري وسريع</li>
-                <li><i class="fa-solid fa-check"></i> دعم الدفع عند الاستلام أو الدفع الإلكتروني</li>
-                <li><i class="fa-solid fa-check"></i> لوحة تحكم سهلة لإضافة المنتجات والعروض</li>
+                <li><span class="ic" data-ic="check"></span> تصنيفات غير محدودة وبحث فوري وسريع</li>
+                <li><span class="ic" data-ic="check"></span> دعم الدفع عند الاستلام أو الدفع الإلكتروني</li>
+                <li><span class="ic" data-ic="check"></span> لوحة تحكم سهلة لإضافة المنتجات والعروض</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> افتح متجرك الآن
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%20%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> افتح متجرك الآن
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="إنشاء متجر إلكتروني متكامل" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 4 -->
           <article class="service-card tilt-card reveal" data-cat="ads">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="target"></span></div>
                 <span class="srv-badge">نتائج مضمونة</span>
               </div>
               <h3 class="srv-title">الإعلانات الممولة والترويج الاحترافي</h3>
               <p class="srv-desc">صفحتك نائمة وتفاعلك ضعيف؟ نحولها لمصدر مبيعات يومي عبر حملات استهداف دقيقة تصل للزبون الجاهز للشراء.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> ترويج فيسبوك، إنستغرام، تيك توك، وسناب شات</li>
-                <li><i class="fa-solid fa-check"></i> استهداف جغرافي دقيق (بغداد، المحافظات، الخليج)</li>
-                <li><i class="fa-solid fa-check"></i> خطط تناسب كل الميزانيات مع متابعة وتحسين يومي</li>
+                <li><span class="ic" data-ic="check"></span> ترويج فيسبوك، إنستغرام، تيك توك، وسناب شات</li>
+                <li><span class="ic" data-ic="check"></span> استهداف جغرافي دقيق (بغداد، المحافظات، الخليج)</li>
+                <li><span class="ic" data-ic="check"></span> خطط تناسب كل الميزانيات مع متابعة وتحسين يومي</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%AA%D8%B1%D9%88%D9%8A%D8%AC%20%D9%88%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%85%D9%85%D9%88%D9%84" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> أطلق حملتك الإعلانية
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%AA%D8%B1%D9%88%D9%8A%D8%AC%20%D9%88%D8%A5%D8%B9%D9%84%D8%A7%D9%86%20%D9%85%D9%85%D9%88%D9%84" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> أطلق حملتك الإعلانية
+              </a>
+              <button type="button" class="srv-add-btn added" data-bind-service="حملة ترويج وإعلان ممول" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="check"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 5 -->
           <article class="service-card tilt-card reveal" data-cat="social">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-rocket"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="rocket"></span></div>
                 <span class="srv-badge">تفاعل صاروخي</span>
               </div>
               <h3 class="srv-title">خدمات الرشق ورفع التفاعل الآمن</h3>
               <p class="srv-desc">عزّز مصداقية حساباتك وادفع منشوراتك نحو الإكسبلور والترند بخدمات رشق فائقة الجودة وثبات عالٍ.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> متابعين، لايكات، ومشاهدات ريلز وتيك توك ويوتيوب</li>
-                <li><i class="fa-solid fa-check"></i> مشتركين ومشاهدات وتفاعلات قنوات تليجرام</li>
-                <li><i class="fa-solid fa-check"></i> دعم البث المباشر (Live) وتعليقات مخصصة</li>
+                <li><span class="ic" data-ic="check"></span> متابعين، لايكات، ومشاهدات ريلز وتيك توك ويوتيوب</li>
+                <li><span class="ic" data-ic="check"></span> مشتركين ومشاهدات وتفاعلات قنوات تليجرام</li>
+                <li><span class="ic" data-ic="check"></span> دعم البث المباشر (Live) وتعليقات مخصصة</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B4%D9%82%20%D9%88%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B9%D9%84" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> اطلب باقة الرشق
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B4%D9%82%20%D9%88%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B9%D9%84" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> اطلب باقة الرشق
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="رشق ورفع تفاعل آمن" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 6 -->
           <article class="service-card tilt-card reveal" data-cat="social">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-crown"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="crown"></span></div>
                 <span class="srv-badge">VIP المشاهير</span>
               </div>
               <h3 class="srv-title">دعم المشاهير وصناع المحتوى</h3>
               <p class="srv-desc">باقات خاصة للبلوغرز، الفنانين، والمؤثرين لرفع الانتشار، تصدّر الترند، وبناء حضور رقمي طاغٍ.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> إدارة حملات الظهور الإعلامي وتصدّر الإكسبلور</li>
-                <li><i class="fa-solid fa-check"></i> تهيئة الحسابات للتوثيق وحمايتها من البلاغات</li>
-                <li><i class="fa-solid fa-check"></i> استراتيجيات محتوى ريلز وتيك توك عالية الجذب</li>
+                <li><span class="ic" data-ic="check"></span> إدارة حملات الظهور الإعلامي وتصدّر الإكسبلور</li>
+                <li><span class="ic" data-ic="check"></span> تهيئة الحسابات للتوثيق وحمايتها من البلاغات</li>
+                <li><span class="ic" data-ic="check"></span> استراتيجيات محتوى ريلز وتيك توك عالية الجذب</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AF%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1%20%D9%88%D8%B5%D9%86%D8%A7%D8%B9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> تواصل لدعم المشاهير
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AF%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1%20%D9%88%D8%B5%D9%86%D8%A7%D8%B9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> تواصل لدعم المشاهير
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="دعم مشاهير وتصدر ترند" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 7 -->
           <article class="service-card tilt-card reveal" data-cat="dev">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="bot"></span></div>
                 <span class="srv-badge">أتمتة ذكية</span>
               </div>
               <h3 class="srv-title">برمجة البوتات وأنظمة الذكاء الاصطناعي</h3>
               <p class="srv-desc">بوتات تليجرام وواتساب ذكية تعمل 24 ساعة للرد على الزبائن، استقبال الطلبات، وإدارة القنوات والمجموعات تلقائياً.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> بوتات مبيعات، اشتراكات، وتوصيات مخصصة</li>
-                <li><i class="fa-solid fa-check"></i> رد تلقائي ذكي بالذكاء الاصطناعي لصفحاتك</li>
-                <li><i class="fa-solid fa-check"></i> استضافة مستقرة وسكربتات بايثون احترافية</li>
+                <li><span class="ic" data-ic="check"></span> بوتات مبيعات، اشتراكات، وتوصيات مخصصة</li>
+                <li><span class="ic" data-ic="check"></span> رد تلقائي ذكي بالذكاء الاصطناعي لصفحاتك</li>
+                <li><span class="ic" data-ic="check"></span> استضافة مستقرة وسكربتات بايثون احترافية</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D8%A8%D9%88%D8%AA%20%D8%A3%D9%88%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%B0%D9%83%D9%8A" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> اطلب برمجة بوتك
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D8%A8%D9%88%D8%AA%20%D8%A3%D9%88%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%B0%D9%83%D9%8A" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> اطلب برمجة بوتك
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="برمجة بوت ذكي (تليجرام/واتساب)" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 8 -->
           <article class="service-card tilt-card reveal" data-cat="ads">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-clapperboard"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="video"></span></div>
                 <span class="srv-badge">إبداع بصري</span>
               </div>
               <h3 class="srv-title">مونتاج فيديوهات ريلز وتصميم الهوية</h3>
               <p class="srv-desc">نصنع لك شعارات فخمة، تصاميم إعلانية تخطف العين، وفيديوهات ريلز وتيك توك احترافية ترفع نسبة النقرات.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> فيديوهات موشن وإعلانات ريلز مع تعليق صوتي</li>
-                <li><i class="fa-solid fa-check"></i> تصميم لوجو وهوية بصرية كاملة لبراندك</li>
-                <li><i class="fa-solid fa-check"></i> بوستات سوشيال ميديا بأعلى دقة وألوان مريحة</li>
+                <li><span class="ic" data-ic="check"></span> فيديوهات موشن وإعلانات ريلز مع تعليق صوتي</li>
+                <li><span class="ic" data-ic="check"></span> تصميم لوجو وهوية بصرية كاملة لبراندك</li>
+                <li><span class="ic" data-ic="check"></span> بوستات سوشيال ميديا بأعلى دقة وألوان مريحة</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%87%D9%88%D9%8A%D8%A9%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> اطلب تصميمك الآن
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%87%D9%88%D9%8A%D8%A9%20%D8%A3%D9%88%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> اطلب تصميمك الآن
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="تصميم هوية وفيديوهات ريلز" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
 
           <!-- 9 -->
           <article class="service-card tilt-card reveal" data-cat="social">
             <div>
               <div class="srv-top">
-                <div class="srv-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="srv-icon"><span class="ic" data-ic="chart"></span></div>
                 <span class="srv-badge">إدارة شاملة</span>
               </div>
               <h3 class="srv-title">إدارة وتطوير حسابات السوشيال ميديا</h3>
               <p class="srv-desc">نستلم صفحاتك بالكامل: جدولة نشر، كتابة محتوى بيعي، تحسين الخوارزميات، وتقارير نمو أسبوعية واضحة.</p>
               <ul class="srv-list">
-                <li><i class="fa-solid fa-check"></i> إدارة فيسبوك، إنستغرام، تيك توك، وتليجرام</li>
-                <li><i class="fa-solid fa-check"></i> حل مشاكل تقييد الإعلانات ورفع جودة الحساب</li>
-                <li><i class="fa-solid fa-check"></i> بناء خطة تسويقية شهرية تسبق بها منافسيك</li>
+                <li><span class="ic" data-ic="check"></span> إدارة فيسبوك، إنستغرام، تيك توك، وتليجرام</li>
+                <li><span class="ic" data-ic="check"></span> حل مشاكل تقييد الإعلانات ورفع جودة الحساب</li>
+                <li><span class="ic" data-ic="check"></span> بناء خطة تسويقية شهرية تسبق بها منافسيك</li>
               </ul>
             </div>
-            <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%B5%D9%81%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> سلّمنا إدارة صفحاتك
-            </a>
+            <div class="srv-actions">
+              <a class="srv-wa-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%B5%D9%81%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7" target="_blank" rel="noopener">
+                <span class="ic" data-ic="whatsapp"></span> سلّمنا إدارة صفحاتك
+              </a>
+              <button type="button" class="srv-add-btn" data-bind-service="إدارة شاملة لحسابات السوشيال ميديا" title="إضافة/إزالة من منشئ الطلب" aria-label="إضافة للطلب">
+                <span class="ic" data-ic="plus"></span>
+              </button>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= PROVEN RESULTS ================= -->
+    <!-- ================= PROVEN RESULTS WITH ANIMATED CURVES ================= -->
     <section id="results">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-tag"><i class="fa-solid fa-fire"></i> أرقام حقيقية تتكلم عنا</div>
+          <div class="sec-tag"><span class="ic" data-ic="fire"></span> أرقام حقيقية تتكلم عنا</div>
           <h2 class="sec-title">الترويج والبرمجة عندنا <span>يصنعان فرقاً حقيقياً</span></h2>
-          <p class="sec-sub">نماذج من نتائج عملائنا الذين نقلوا مشاريعهم من الجمود إلى مبيعات يومية وتفاعل مليونـي.</p>
+          <p class="sec-sub">نماذج من نتائج عملائنا الذين نقلوا مشاريعهم من الجمود إلى مبيعات يومية وتفاعل مليوني.</p>
         </div>
 
         <div class="results-grid">
@@ -2382,6 +3035,11 @@
             <div class="result-top">
               <span class="result-kpi">+410%</span>
               <span class="result-chip">مبيعات يومية</span>
+            </div>
+            <div class="sparkline-box">
+              <svg viewBox="0 0 260 62" preserveAspectRatio="none">
+                <path class="spark-path" d="M 4 54 C 42 52, 66 44, 96 36 C 128 28, 152 34, 184 18 C 212 6, 232 10, 256 4" />
+              </svg>
             </div>
             <h3>متجر أزياء وعطور — بغداد</h3>
             <p>بناء متجر إلكتروني سريع مربوط بالواتساب مع حملة ترويج فيسبوك وإنستغرام باستهداف دقيق للمحافظات.</p>
@@ -2397,6 +3055,11 @@
               <span class="result-kpi">1.8M+</span>
               <span class="result-chip">ترند وإكسبلور</span>
             </div>
+            <div class="sparkline-box">
+              <svg viewBox="0 0 260 62" preserveAspectRatio="none">
+                <path class="spark-path" d="M 4 56 C 48 54, 78 50, 114 34 C 148 18, 174 22, 206 10 C 228 3, 242 5, 256 2" />
+              </svg>
+            </div>
             <h3>حملة دعم صانع محتوى ومطعم</h3>
             <p>مونتاج فيديوهات ريلز احترافية مع خطة ترويج ذكية ودعم تفاعل آمن رفعت الحساب لتصدر الترند.</p>
             <div class="growth-bar-wrap"><div class="growth-bar" data-width="98%"></div></div>
@@ -2410,6 +3073,11 @@
             <div class="result-top">
               <span class="result-kpi">24/7</span>
               <span class="result-chip">أتمتة كاملة</span>
+            </div>
+            <div class="sparkline-box">
+              <svg viewBox="0 0 260 62" preserveAspectRatio="none">
+                <path class="spark-path" d="M 4 50 C 40 42, 76 38, 112 28 C 148 22, 180 18, 214 12 C 234 8, 246 6, 256 5" />
+              </svg>
             </div>
             <h3>شركة خدمات وتطبيق + بوت مبيعات</h3>
             <p>برمجة موقع تعريفي فخم مع بوت تليجرام وواتساب يستقبل طلبات الزبائن ويرد عليهم تلقائياً بدون توقف.</p>
@@ -2427,9 +3095,9 @@
     <section id="builder">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-tag"><i class="fa-solid fa-wand-sparkles"></i> منشئ الطلب الذكي</div>
+          <div class="sec-tag"><span class="ic" data-ic="sparkles"></span> منشئ الطلب الذكي</div>
           <h2 class="sec-title">صمّم <span>طلبك أو باقتك</span> خلال 15 ثانية</h2>
-          <p class="sec-sub">اختر الخدمات والمنصات التي تريدها، وسيجهز لك النظام رسالة منظمة جاهزة للإرسال الفوري إلى واتساب تاركت ميديا.</p>
+          <p class="sec-sub">اختر الخدمات والمنصات التي تريدها، وسيجهز لك النظام رسالة احترافية جاهزة للإرسال الفوري إلى واتساب تاركت ميديا.</p>
         </div>
 
         <div class="builder-box reveal">
@@ -2437,26 +3105,26 @@
             <div>
               <div class="step-label"><span class="step-num">1</span> اختر الخدمات المطلوبة (يمكنك اختيار أكثر من خدمة):</div>
               <div class="chips-wrap" id="serviceChips">
-                <button type="button" class="select-chip selected" data-val="إنشاء موقع إلكتروني احترافي"><i class="fa-solid fa-globe"></i> موقع إلكتروني</button>
-                <button type="button" class="select-chip" data-val="برمجة تطبيق هاتف (Android/iOS)"><i class="fa-solid fa-mobile-screen"></i> تطبيق هاتف</button>
-                <button type="button" class="select-chip" data-val="إنشاء متجر إلكتروني متكامل"><i class="fa-solid fa-store"></i> متجر إلكتروني</button>
-                <button type="button" class="select-chip selected" data-val="حملة ترويج وإعلان ممول"><i class="fa-solid fa-bullhorn"></i> ترويج وإعلان ممول</button>
-                <button type="button" class="select-chip" data-val="رشق ورفع تفاعل آمن"><i class="fa-solid fa-rocket"></i> رشق وتفاعل</button>
-                <button type="button" class="select-chip" data-val="دعم مشاهير وتصدر ترند"><i class="fa-solid fa-crown"></i> دعم مشاهير</button>
-                <button type="button" class="select-chip" data-val="برمجة بوت ذكي (تليجرام/واتساب)"><i class="fa-solid fa-robot"></i> برمجة بوتات</button>
-                <button type="button" class="select-chip" data-val="تصميم هوية وفيديوهات ريلز"><i class="fa-solid fa-video"></i> تصاميم وريلز</button>
-                <button type="button" class="select-chip" data-val="إدارة شاملة لحسابات السوشيال ميديا"><i class="fa-solid fa-chart-pie"></i> إدارة صفحات</button>
+                <button type="button" class="select-chip selected" data-val="إنشاء موقع إلكتروني احترافي"><span class="ic" data-ic="globe"></span> موقع إلكتروني</button>
+                <button type="button" class="select-chip" data-val="برمجة تطبيق هاتف (Android/iOS)"><span class="ic" data-ic="phone-app"></span> تطبيق هاتف</button>
+                <button type="button" class="select-chip" data-val="إنشاء متجر إلكتروني متكامل"><span class="ic" data-ic="cart"></span> متجر إلكتروني</button>
+                <button type="button" class="select-chip selected" data-val="حملة ترويج وإعلان ممول"><span class="ic" data-ic="megaphone"></span> ترويج وإعلان ممول</button>
+                <button type="button" class="select-chip" data-val="رشق ورفع تفاعل آمن"><span class="ic" data-ic="rocket"></span> رشق وتفاعل</button>
+                <button type="button" class="select-chip" data-val="دعم مشاهير وتصدر ترند"><span class="ic" data-ic="crown"></span> دعم مشاهير</button>
+                <button type="button" class="select-chip" data-val="برمجة بوت ذكي (تليجرام/واتساب)"><span class="ic" data-ic="bot"></span> برمجة بوتات</button>
+                <button type="button" class="select-chip" data-val="تصميم هوية وفيديوهات ريلز"><span class="ic" data-ic="video"></span> تصاميم وريلز</button>
+                <button type="button" class="select-chip" data-val="إدارة شاملة لحسابات السوشيال ميديا"><span class="ic" data-ic="chart"></span> إدارة صفحات</button>
               </div>
 
               <div class="step-label"><span class="step-num">2</span> المنصات المستهدفة:</div>
               <div class="chips-wrap" id="platformChips">
-                <button type="button" class="select-chip selected" data-val="فيسبوك"><i class="fa-brands fa-facebook"></i> فيسبوك</button>
-                <button type="button" class="select-chip selected" data-val="إنستغرام"><i class="fa-brands fa-instagram"></i> إنستغرام</button>
-                <button type="button" class="select-chip" data-val="تيك توك"><i class="fa-brands fa-tiktok"></i> تيك توك</button>
-                <button type="button" class="select-chip" data-val="تليجرام"><i class="fa-brands fa-telegram"></i> تليجرام</button>
-                <button type="button" class="select-chip" data-val="يوتيوب"><i class="fa-brands fa-youtube"></i> يوتيوب</button>
-                <button type="button" class="select-chip" data-val="سناب شات"><i class="fa-brands fa-snapchat"></i> سناب شات</button>
-                <button type="button" class="select-chip" data-val="موقع/تطبيق خاص"><i class="fa-solid fa-code"></i> ويب / تطبيق</button>
+                <button type="button" class="select-chip selected" data-val="فيسبوك"><span class="ic" data-ic="share"></span> فيسبوك</button>
+                <button type="button" class="select-chip selected" data-val="إنستغرام"><span class="ic" data-ic="camera"></span> إنستغرام</button>
+                <button type="button" class="select-chip" data-val="تيك توك"><span class="ic" data-ic="video"></span> تيك توك</button>
+                <button type="button" class="select-chip" data-val="تليجرام"><span class="ic" data-ic="send"></span> تليجرام</button>
+                <button type="button" class="select-chip" data-val="يوتيوب"><span class="ic" data-ic="play"></span> يوتيوب</button>
+                <button type="button" class="select-chip" data-val="سناب شات"><span class="ic" data-ic="sparkles"></span> سناب شات</button>
+                <button type="button" class="select-chip" data-val="موقع/تطبيق خاص"><span class="ic" data-ic="code"></span> ويب / تطبيق</button>
               </div>
 
               <div class="step-label"><span class="step-num">3</span> مستوى الباقة ومعلومات إضافية:</div>
@@ -2473,12 +3141,21 @@
             </div>
 
             <div class="summary-panel">
-              <div class="summary-title"><i class="fa-solid fa-terminal"></i> معاينة طلبك الفوري</div>
+              <div class="summary-head">
+                <div class="summary-title"><span class="ic" data-ic="terminal"></span> معاينة طلبك الفوري</div>
+                <span class="count-badge" id="selectedCountBadge">2 خدمات</span>
+              </div>
               <div class="summary-preview" id="orderPreview"></div>
-              <a href="#" id="sendOrderWa" target="_blank" rel="noopener" class="btn-primary-wa" style="width:100%;">
-                <i class="fa-brands fa-whatsapp"></i>
-                <span>إرسال الطلب للواتساب الآن</span>
-              </a>
+              <div class="summary-btns">
+                <a href="https://wa.me/9647802778851" id="sendOrderWa" target="_blank" rel="noopener" class="btn-primary-wa" style="width:100%;">
+                  <span class="ic" data-ic="whatsapp"></span>
+                  <span>إرسال الطلب للواتساب الآن</span>
+                </a>
+                <button type="button" class="btn-copy-order" id="copyOrderBtn">
+                  <span class="ic" data-ic="copy"></span>
+                  <span>نسخ نص الطلب</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -2489,28 +3166,32 @@
     <section id="journey">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-tag"><i class="fa-solid fa-award"></i> مسيرة نجاح حقيقية</div>
+          <div class="sec-tag"><span class="ic" data-ic="award"></span> مسيرة نجاح حقيقية</div>
           <h2 class="sec-title">نعمل في هذا المجال <span>منذ عام 2017</span></h2>
           <p class="sec-sub">أكثر من 9 سنوات من التطوير المستمر، نواكب كل تحديث في عالم البرمجة وخوارزميات الإعلانات.</p>
         </div>
 
         <div class="timeline-grid reveal">
           <div class="time-card">
+            <div class="time-dot"></div>
             <div class="time-year">2017</div>
             <h3>الانطلاقة في عالم الترويج</h3>
             <p>بدأنا بإدارة الصفحات والحملات الممولة، وبنينا قاعدة قوية من المعلنين والتجار داخل العراق.</p>
           </div>
           <div class="time-card">
+            <div class="time-dot"></div>
             <div class="time-year">2020</div>
             <h3>التوسع في البرمجة والمتاجر</h3>
             <p>أطلقنا قسم البرمجة المتكامل لتجهيز المواقع الإلكترونية، المتاجر، وأنظمة البوتات الذكية.</p>
           </div>
           <div class="time-card">
+            <div class="time-dot"></div>
             <div class="time-year">2023</div>
             <h3>دعم المشاهير والترند</h3>
             <p>تطوير منظومة دعم شاملة لصناع المحتوى والمشاهير على تيك توك وإنستغرام وتليجرام.</p>
           </div>
           <div class="time-card">
+            <div class="time-dot"></div>
             <div class="time-year">2026</div>
             <h3>الريادة الرقمية الشاملة</h3>
             <p>دمج تقنيات الذكاء الاصطناعي وأحدث واجهات الويب والتطبيقات لتحقيق أعلى عائد لعملائنا.</p>
@@ -2523,7 +3204,7 @@
     <section id="articles">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-tag"><i class="fa-solid fa-newspaper"></i> مدونة ومعرفة تاركت ميديا</div>
+          <div class="sec-tag"><span class="ic" data-ic="book"></span> مدونة ومعرفة تاركت ميديا</div>
           <h2 class="sec-title">مقالات وأسرار <span>مضاعفة المبيعات والانتشار</span></h2>
           <p class="sec-sub">اضغط على أي مقال لقراءة الدليل الكامل وتطبيق أسرار النجاح الرقمي على مشروعك.</p>
         </div>
@@ -2532,45 +3213,45 @@
           <article class="article-card reveal" data-article="0">
             <div class="article-cover">
               <span class="article-cat">إعلانات ومبيعات</span>
-              <i class="fa-solid fa-bullseye bg-ic"></i>
-              <span style="font-size:0.8rem; color:#e2e8f0; font-weight:700;"><i class="fa-regular fa-clock"></i> 3 دقائق قراءة</span>
+              <span class="ic bg-ic" data-ic="target"></span>
+              <span style="font-size:0.8rem; color:#e2e8f0; font-weight:700; display:inline-flex; align-items:center; gap:6px;"><span class="ic" data-ic="clock"></span> 3 دقائق قراءة</span>
             </div>
             <div class="article-body">
               <div>
                 <h3>لماذا صفحتك نائمة وتفاعلك ضعيف؟ 5 أسرار لتحويل الترويج إلى مبيعات يومية</h3>
                 <p>تعرف على الأخطاء التي تحرق ميزانية الإعلان الممول وكيف يستهدف المحترفون الزبون الجاهز للشراء.</p>
               </div>
-              <span class="read-more">اقرأ المقال بالكامل <i class="fa-solid fa-arrow-left"></i></span>
+              <span class="read-more">اقرأ المقال بالكامل <span class="ic" data-ic="arrow-left"></span></span>
             </div>
           </article>
 
           <article class="article-card reveal" data-article="1">
             <div class="article-cover">
               <span class="article-cat">برمجة ومواقع</span>
-              <i class="fa-solid fa-laptop-code bg-ic"></i>
-              <span style="font-size:0.8rem; color:#e2e8f0; font-weight:700;"><i class="fa-regular fa-clock"></i> 4 دقائق قراءة</span>
+              <span class="ic bg-ic" data-ic="code"></span>
+              <span style="font-size:0.8rem; color:#e2e8f0; font-weight:700; display:inline-flex; align-items:center; gap:6px;"><span class="ic" data-ic="clock"></span> 4 دقائق قراءة</span>
             </div>
             <div class="article-body">
               <div>
                 <h3>لماذا تحتاج موقعاً أو متجراً إلكترونياً خاصاً بجانب صفحات السوشيال ميديا؟</h3>
                 <p>الموقع الاحترافي يمنحك هيبة البراند، يحمي عملك من إغلاق الصفحات، ويضاعف ثقة الزبون عند الإعلان.</p>
               </div>
-              <span class="read-more">اقرأ المقال بالكامل <i class="fa-solid fa-arrow-left"></i></span>
+              <span class="read-more">اقرأ المقال بالكامل <span class="ic" data-ic="arrow-left"></span></span>
             </div>
           </article>
 
           <article class="article-card reveal" data-article="2">
             <div class="article-cover">
               <span class="article-cat">ترند وسوشيال ميديا</span>
-              <i class="fa-solid fa-fire-flame-curved bg-ic"></i>
-              <span style="font-size:0.8rem; color:#e2e8f0; font-weight:700;"><i class="fa-regular fa-clock"></i> 3 دقائق قراءة</span>
+              <span class="ic bg-ic" data-ic="fire"></span>
+              <span style="font-size:0.8rem; color:#e2e8f0; font-weight:700; display:inline-flex; align-items:center; gap:6px;"><span class="ic" data-ic="clock"></span> 3 دقائق قراءة</span>
             </div>
             <div class="article-body">
               <div>
                 <h3>خطة تصدّر الإكسبلور والترند في إنستغرام وتيك توك بطريقة آمنة وذكية</h3>
                 <p>كيف تجمع بين فيديو ريلز قوي، تفاعل أولي مدروس، ودعم احترافي لرفع مشاهداتك إلى الملايين.</p>
               </div>
-              <span class="read-more">اقرأ المقال بالكامل <i class="fa-solid fa-arrow-left"></i></span>
+              <span class="read-more">اقرأ المقال بالكامل <span class="ic" data-ic="arrow-left"></span></span>
             </div>
           </article>
         </div>
@@ -2581,25 +3262,25 @@
     <section id="faq">
       <div class="container">
         <div class="sec-head reveal">
-          <div class="sec-tag"><i class="fa-solid fa-circle-question"></i> إجابات واضحة</div>
+          <div class="sec-tag"><span class="ic" data-ic="help"></span> إجابات واضحة</div>
           <h2 class="sec-title">الأسئلة <span>الأكثر شيوعاً</span></h2>
         </div>
 
         <div class="faq-list reveal">
           <div class="faq-item active">
-            <button class="faq-q"><span>كم يستغرق تجهيز الموقع الإلكتروني أو المتجر؟</span><i class="fa-solid fa-chevron-down"></i></button>
+            <button type="button" class="faq-q"><span>كم يستغرق تجهيز الموقع الإلكتروني أو المتجر؟</span><span class="ic" data-ic="chev-down"></span></button>
             <div class="faq-a">صفحات الهبوط والمواقع التعريفية الفخمة تُجهّز خلال 24 إلى 72 ساعة فقط، أما المتاجر والتطبيقات المتكاملة فتُسلّم حسب تفاصيل المشروع مع معاينة مستمرة خطوة بخطوة.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>هل الترويج والإعلانات الممولة تناسب الميزانيات الصغيرة أيضاً؟</span><i class="fa-solid fa-chevron-down"></i></button>
+            <button type="button" class="faq-q"><span>هل الترويج والإعلانات الممولة تناسب الميزانيات الصغيرة أيضاً؟</span><span class="ic" data-ic="chev-down"></span></button>
             <div class="faq-a">نعم بالتأكيد! في تاركت ميديا لدينا خطط مرنة تناسب كل الميزانيات، من المشاريع المنزلية والمتاجر الناشئة حتى الشركات الكبرى والمشاهير، مع التركيز على تحقيق أعلى عائد فعلي.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>هل خدمات الرشق ودعم الحسابات آمنة على حساباتي؟</span><i class="fa-solid fa-chevron-down"></i></button>
+            <button type="button" class="faq-q"><span>هل خدمات الرشق ودعم الحسابات آمنة على حساباتي؟</span><span class="ic" data-ic="chev-down"></span></button>
             <div class="faq-a">جميع خدماتنا تعمل بدون طلب كلمة مرور حسابك أبداً، وبخوادم عالية الجودة وآمنة تماماً تحافظ على صحة الحساب وتدعم ظهوره في نتائج البحث والإكسبلور.</div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>كيف أبدأ الطلب وما هي طرق الدفع المتاحة؟</span><i class="fa-solid fa-chevron-down"></i></button>
+            <button type="button" class="faq-q"><span>كيف أبدأ الطلب وما هي طرق الدفع المتاحة؟</span><span class="ic" data-ic="chev-down"></span></button>
             <div class="faq-a">فقط اضغط على أي زر واتساب في الموقع أو راسلنا على الرقم 07802778851. نوفر طرق دفع سهلة داخل العراق (زين كاش، ماستر كارد، آسيا حوالة، تحويل مصرفي) وخارجه.</div>
           </div>
         </div>
@@ -2610,13 +3291,19 @@
     <section>
       <div class="container">
         <div class="mega-cta reveal">
-          <div class="phone-highlight"><i class="fa-brands fa-whatsapp" style="color:#25d366;"></i> 07802778851</div>
-          <h2>لا تترك منافسيك يسبقونك — ابدأ نجاحك الآن!</h2>
-          <p>فريق <strong>تاركت ميديا (Target Media)</strong> جاهز فوراً لاستلام مشروعك: برمجة مواقع وتطبيقات ومتاجر، ترويج وإعلانات ممولة، رشق ودعم مشاهير. استشارتك الأولى مجانية عبر الواتساب.</p>
-          <a class="btn-primary-wa" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A8%D8%AF%D8%A1%20%D9%81%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%20%D8%A7%D9%84%D8%A2%D9%86" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span>راسلنا على واتساب للحجز الفوري</span>
-          </a>
+          <div class="mega-cta-inner">
+            <button type="button" class="phone-highlight" id="copyPhoneBtn" title="اضغط لنسخ الرقم">
+              <span class="ic" data-ic="whatsapp" style="color:#25d366;"></span>
+              <span>07802778851</span>
+              <span class="ic" data-ic="copy" style="font-size:0.9rem; opacity:0.8;"></span>
+            </button>
+            <h2>لا تترك منافسيك يسبقونك — ابدأ نجاحك الآن!</h2>
+            <p>فريق <strong>تاركت ميديا (Target Media)</strong> جاهز فوراً لاستلام مشروعك: برمجة مواقع وتطبيقات ومتاجر، ترويج وإعلانات ممولة، رشق ودعم مشاهير. استشارتك الأولى مجانية عبر الواتساب.</p>
+            <a class="btn-primary-wa magnetic-btn" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A8%D8%AF%D8%A1%20%D9%81%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%20%D8%A7%D9%84%D8%A2%D9%86" target="_blank" rel="noopener">
+              <span class="ic" data-ic="whatsapp"></span>
+              <span>راسلنا على واتساب للحجز الفوري</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -2628,11 +3315,11 @@
           <div class="footer-col">
             <div class="brand" style="margin-bottom:14px;">
               <div class="brand-text">
-                <span class="brand-title" style="font-size:1.35rem;">تاركت ميديا — Target Media</span>
+                <span class="brand-title" style="font-size:1.38rem;">Target Media — تاركت ميديا</span>
                 <span class="brand-sub">ترويج يصنع الفرق • برمجة وإعلانات منذ 2017</span>
               </div>
             </div>
-            <p style="color:var(--text-muted); font-size:0.9rem; max-width:380px;">
+            <p style="color:var(--text-muted); font-size:0.92rem; max-width:390px;">
               وجهتك الأولى لتجهيز وبناء المواقع الإلكترونية، التطبيقات، المتاجر، البوتات، الإعلانات الممولة، الرشق ودعم المشاهير على كافة منصات التواصل الاجتماعي.
             </p>
           </div>
@@ -2651,16 +3338,16 @@
           <div class="footer-col">
             <h4>التواصل المباشر</h4>
             <ul class="footer-links">
-              <li><a href="https://wa.me/9647802778851" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="color:#25d366;"></i> واتساب: <span class="mono">07802778851</span></a></li>
-              <li><a href="tel:+9647802778851"><i class="fa-solid fa-phone" style="color:var(--primary);"></i> اتصال مباشر: <span class="mono">07802778851</span></a></li>
-              <li style="color:var(--text-muted); font-size:0.9rem;"><i class="fa-solid fa-location-dot" style="color:var(--accent);"></i> بغداد، العراق — نخدم جميع الدول العربية</li>
+              <li><a href="https://wa.me/9647802778851" target="_blank" rel="noopener"><span class="ic" data-ic="whatsapp" style="color:#25d366;"></span> واتساب: <span class="mono">07802778851</span></a></li>
+              <li><a href="tel:+9647802778851"><span class="ic" data-ic="phone" style="color:var(--primary);"></span> اتصال مباشر: <span class="mono">07802778851</span></a></li>
+              <li style="color:var(--text-muted); font-size:0.9rem; display:inline-flex; align-items:center; gap:8px;"><span class="ic" data-ic="pin" style="color:var(--accent);"></span> بغداد، العراق — نخدم جميع الدول العربية</li>
             </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
           <div>© 2017 - 2026 <strong>Target Media (تاركت ميديا)</strong> — جميع الحقوق محفوظة.</div>
-          <div class="dev-credit">تصميم وبرمجة: علي المشهداني (777) <i class="fa-solid fa-code"></i></div>
+          <div class="dev-credit">تصميم وبرمجة: علي المشهداني (777) <span class="ic" data-ic="code"></span></div>
         </div>
       </div>
     </footer>
@@ -2669,14 +3356,14 @@
   <!-- Article Reader Modal -->
   <div class="modal-backdrop" id="articleModal">
     <div class="modal-box">
-      <button class="modal-close" id="modalClose" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+      <button type="button" class="modal-close" id="modalClose" aria-label="إغلاق"><span class="ic" data-ic="x"></span></button>
       <span class="sec-tag" id="modalCat" style="margin-bottom:10px;"></span>
-      <h2 id="modalTitle" style="font-size:1.5rem; font-weight:900; margin-bottom:16px; line-height:1.4;"></h2>
+      <h2 id="modalTitle" style="font-size:1.52rem; font-weight:900; margin-bottom:16px; line-height:1.4;"></h2>
       <div class="modal-content-body" id="modalBody"></div>
       <div style="margin-top:24px; padding-top:18px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;">
         <span style="color:var(--primary-bright); font-weight:800; font-size:0.92rem;">جاهز تطبق هالنجاح على مشروعك؟</span>
         <a class="btn-wa-mini" style="display:inline-flex;" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D9%82%D8%B1%D8%A3%D8%AA%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84%20%D9%81%D9%8A%20%D9%85%D9%88%D9%82%D8%B9%D9%83%D9%85%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> استشارة مجانية عبر واتساب
+          <span class="ic" data-ic="whatsapp"></span> استشارة مجانية عبر واتساب
         </a>
       </div>
     </div>
@@ -2684,40 +3371,162 @@
 
   <!-- Floating WhatsApp (Desktop) -->
   <a class="floating-wa" href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%84%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9" target="_blank" rel="noopener">
-    <i class="fa-brands fa-whatsapp"></i>
+    <span class="ic" data-ic="whatsapp"></span>
     <span>تواصل واتساب: 07802778851</span>
   </a>
 
   <!-- Sticky Bottom WhatsApp Bar (Mobile) -->
   <div class="mobile-sticky-wa">
     <a href="https://wa.me/9647802778851?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%AA%D8%A7%D8%B1%D9%83%D8%AA%20%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A2%D9%86" target="_blank" rel="noopener">
-      <i class="fa-brands fa-whatsapp" style="font-size:1.3rem;"></i>
+      <span class="ic" data-ic="whatsapp" style="font-size:1.3rem;"></span>
       <span>راسلنا واتساب الآن • 07802778851</span>
     </a>
   </div>
 
   <!-- Scroll To Top -->
-  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">
-    <i class="fa-solid fa-arrow-up"></i>
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="العودة للأعلى">
+    <span class="ic" data-ic="arrow-up"></span>
   </button>
 
   <script>
     /* =====================================================
-       1. PRELOADER SMOOTH EXIT
+       INLINE VECTOR ICON ENGINE (100% ZERO-DEPENDENCY SHARP SVGS)
        ===================================================== */
-    window.addEventListener('load', () => {
-      setTimeout(() => {
-        document.getElementById('preloader').classList.add('hidden');
-      }, 650);
+    const ICONS = {
+      whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-5.46-4.45-9.92-9.91-9.92zm5.78 14.01c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.41-5.21-4.61-.15-.2-1.24-1.65-1.24-3.15s.78-2.24 1.06-2.54c.28-.3.61-.38.81-.38.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.61.86 2.1.94 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.53-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.45 1.52.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.41-.25.69-.15.28.1 1.77.84 2.08.99.3.15.51.23.58.36.08.13.08.76-.16 1.44z"/></svg>',
+      sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M5 3v4M3 5h4M19 17v4M17 19h4"/></svg>',
+      'vol-on': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
+      'vol-off': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>',
+      menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>',
+      x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+      'chev-left': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>',
+      'chev-down': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
+      'arrow-left': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>',
+      'arrow-up': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>',
+      sliders: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>',
+      shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>',
+      bolt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+      globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+      code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
+      target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
+      rocket: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>',
+      crown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg>',
+      camera: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>',
+      share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>',
+      video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>',
+      send: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>',
+      play: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><polygon points="10 9 15 12 10 15 10 9"/></svg>',
+      'phone-app': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>',
+      bot: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M12 2v6"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>',
+      gem: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/></svg>',
+      fire: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-2-1-4-2-5.5 0 2-1.5 3-2.5 2.5C14 5.5 13 3.5 12 2z"/><path d="M8.5 14.5A4.5 4.5 0 1 0 17 16"/></svg>',
+      award: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>',
+      chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
+      calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>',
+      megaphone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>',
+      star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+      layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>',
+      check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>',
+      plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>',
+      cart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>',
+      terminal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>',
+      copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+      book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+      clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+      help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+      phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
+      pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>'
+    };
+
+    function renderIcon(name) {
+      return ICONS[name] || '';
+    }
+
+    document.querySelectorAll('.ic[data-ic]').forEach((el) => {
+      el.innerHTML = renderIcon(el.dataset.ic);
     });
-    setTimeout(() => {
+
+    /* =====================================================
+       0. TOAST & OPTIONAL WEB AUDIO UI MICRO-SOUNDS
+       ===================================================== */
+    let soundEnabled = false;
+    let audioCtx = null;
+
+    function playClickTone(freq = 560, duration = 0.06) {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.4, audioCtx.currentTime + duration);
+        gain.gain.setValueAtTime(0.045, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (e) {}
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('luxuryToast');
+      const textEl = document.getElementById('toastText');
+      if (!toast || !textEl) return;
+      textEl.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+
+    function copyTextSafe(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(successMsg); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    /* =====================================================
+       1. CINEMATIC PRELOADER WITH SMOOTH PROGRESS
+       ===================================================== */
+    (function initPreloader() {
       const pre = document.getElementById('preloader');
-      if (pre) pre.classList.add('hidden');
-    }, 2000);
+      const bar = document.getElementById('loaderBar');
+      const pct = document.getElementById('loaderPct');
+      let val = 0;
+      const timer = setInterval(() => {
+        val = Math.min(100, val + Math.floor(Math.random() * 18) + 14);
+        if (bar) bar.style.width = val + '%';
+        if (pct) pct.textContent = val + '%';
+        if (val >= 100) {
+          clearInterval(timer);
+          setTimeout(() => { if (pre) pre.classList.add('hidden'); }, 200);
+        }
+      }, 60);
+      setTimeout(() => {
+        clearInterval(timer);
+        if (pre) pre.classList.add('hidden');
+      }, 1400);
+    })();
 
     /* =====================================================
        2. INTERACTIVE 3D STARFIELD + NEURAL CONSTELLATION
-          REACTS TO SCROLL SPEED, MOUSE & TOUCH!
+          + METEORS + CLICK SPARKLE BURSTS
        ===================================================== */
     const canvas = document.getElementById('space-canvas');
     const ctx = canvas.getContext('2d');
@@ -2731,49 +3540,74 @@
     const getThemeRGB = () => {
       const style = getComputedStyle(document.documentElement);
       return {
-        star: style.getPropertyValue('--star-color').trim() || '245, 197, 66',
-        line: style.getPropertyValue('--line-color').trim() || '255, 42, 75'
+        star: style.getPropertyValue('--star-rgb').trim() || '245, 197, 66',
+        line: style.getPropertyValue('--line-rgb').trim() || '255, 42, 75'
       };
     };
 
-    const STAR_COUNT = window.innerWidth < 768 ? 75 : 135;
+    const STAR_COUNT = window.innerWidth < 768 ? 78 : 148;
     const stars = [];
     const meteors = [];
+    const bursts = [];
 
     for (let i = 0; i < STAR_COUNT; i++) {
       stars.push({
         x: Math.random() * W,
         y: Math.random() * H,
-        z: Math.random() * 2 + 0.4,
-        r: Math.random() * 1.9 + 0.5,
-        vx: (Math.random() - 0.5) * 0.38,
-        vy: (Math.random() - 0.5) * 0.38,
+        z: Math.random() * 2.2 + 0.35,
+        r: Math.random() * 2.1 + 0.5,
+        vx: (Math.random() - 0.5) * 0.36,
+        vy: (Math.random() - 0.5) * 0.36,
         twinkle: Math.random() * Math.PI * 2
       });
     }
 
     function spawnMeteor() {
       meteors.push({
-        x: Math.random() * W * 1.2,
-        y: -20,
-        len: Math.random() * 90 + 55,
-        speed: Math.random() * 10 + 8,
+        x: Math.random() * W * 1.25,
+        y: -25,
+        len: Math.random() * 110 + 65,
+        speed: Math.random() * 11 + 8,
         alpha: 1
       });
     }
+
+    function spawnBurst(x, y, count = 16) {
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+        const speed = Math.random() * 3.8 + 1.4;
+        bursts.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          r: Math.random() * 2.4 + 1,
+          alpha: 1
+        });
+      }
+    }
+
     setInterval(() => {
-      if (Math.random() < 0.65) spawnMeteor();
-    }, 3200);
+      if (Math.random() < 0.7) spawnMeteor();
+    }, 2800);
 
     window.addEventListener('resize', () => {
       W = canvas.width = window.innerWidth;
       H = canvas.height = window.innerHeight;
     });
 
+    const cursorAura = document.getElementById('cursorAura');
     window.addEventListener('mousemove', (e) => {
       pointer.x = e.clientX;
       pointer.y = e.clientY;
       pointer.active = true;
+      if (cursorAura) {
+        cursorAura.classList.add('active');
+        cursorAura.style.transform = `translate3d(${e.clientX - 170}px, ${e.clientY - 170}px, 0)`;
+      }
+    });
+
+    window.addEventListener('click', (e) => {
+      spawnBurst(e.clientX, e.clientY, 14);
     });
 
     window.addEventListener('touchmove', (e) => {
@@ -2787,90 +3621,91 @@
     function animateSpace() {
       ctx.clearRect(0, 0, W, H);
       const colors = getThemeRGB();
-
-      // Smooth decay for scroll warp velocity
       scrollVelocity *= 0.9;
 
-      // Update & draw stars
       for (let i = 0; i < stars.length; i++) {
         const s = stars[i];
-        s.twinkle += 0.03;
+        s.twinkle += 0.032;
         s.x += s.vx * s.z;
-        s.y += s.vy * s.z - scrollVelocity * 0.16 * s.z;
+        s.y += s.vy * s.z - scrollVelocity * 0.17 * s.z;
 
-        // Interactive repel/attract subtle drift near pointer
         if (pointer.active) {
           const dx = pointer.x - s.x;
           const dy = pointer.y - s.y;
           const dist = Math.hypot(dx, dy);
-          if (dist < 150 && dist > 1) {
-            s.x -= (dx / dist) * 0.45;
-            s.y -= (dy / dist) * 0.45;
+          if (dist < 155 && dist > 1) {
+            s.x -= (dx / dist) * 0.5;
+            s.y -= (dy / dist) * 0.5;
           }
         }
 
-        // Wrap edges smoothly
-        if (s.x < -10) s.x = W + 10;
-        if (s.x > W + 10) s.x = -10;
-        if (s.y < -10) s.y = H + 10;
-        if (s.y > H + 10) s.y = -10;
+        if (s.x < -12) s.x = W + 12;
+        if (s.x > W + 12) s.x = -12;
+        if (s.y < -12) s.y = H + 12;
+        if (s.y > H + 12) s.y = -12;
 
-        const alpha = 0.35 + Math.sin(s.twinkle) * 0.35 + (s.z * 0.12);
+        const alpha = 0.35 + Math.sin(s.twinkle) * 0.35 + s.z * 0.14;
         ctx.beginPath();
         ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(${colors.star}, ${Math.min(alpha, 0.95)})`;
+        ctx.fillStyle = `rgba(${colors.star}, ${Math.min(alpha, 0.96)})`;
         ctx.fill();
 
-        // Neural network connecting lines
         for (let j = i + 1; j < stars.length; j++) {
           const s2 = stars[j];
           const d = Math.hypot(s.x - s2.x, s.y - s2.y);
-          if (d < 105) {
+          if (d < 108) {
             ctx.beginPath();
             ctx.moveTo(s.x, s.y);
             ctx.lineTo(s2.x, s2.y);
-            ctx.strokeStyle = `rgba(${colors.star}, ${(1 - d / 105) * 0.18})`;
+            ctx.strokeStyle = `rgba(${colors.star}, ${(1 - d / 108) * 0.17})`;
             ctx.lineWidth = 0.7;
             ctx.stroke();
           }
         }
 
-        // Connect to pointer for futuristic programmer feel
         if (pointer.active) {
           const pd = Math.hypot(s.x - pointer.x, s.y - pointer.y);
-          if (pd < 145) {
+          if (pd < 155) {
             ctx.beginPath();
             ctx.moveTo(s.x, s.y);
             ctx.lineTo(pointer.x, pointer.y);
-            ctx.strokeStyle = `rgba(${colors.line}, ${(1 - pd / 145) * 0.32})`;
-            ctx.lineWidth = 0.9;
+            ctx.strokeStyle = `rgba(${colors.line}, ${(1 - pd / 155) * 0.34})`;
+            ctx.lineWidth = 0.95;
             ctx.stroke();
           }
         }
       }
 
-      // Shooting stars / meteors
       for (let i = meteors.length - 1; i >= 0; i--) {
         const m = meteors[i];
         m.x -= m.speed;
-        m.y += m.speed * 0.65;
-        m.alpha -= 0.018;
-
-        if (m.alpha <= 0) {
-          meteors.splice(i, 1);
-          continue;
-        }
-        const grad = ctx.createLinearGradient(m.x, m.y, m.x + m.len, m.y - m.len * 0.65);
+        m.y += m.speed * 0.62;
+        m.alpha -= 0.017;
+        if (m.alpha <= 0) { meteors.splice(i, 1); continue; }
+        const grad = ctx.createLinearGradient(m.x, m.y, m.x + m.len, m.y - m.len * 0.62);
         grad.addColorStop(0, `rgba(255, 255, 255, ${m.alpha})`);
-        grad.addColorStop(0.4, `rgba(${colors.star}, ${m.alpha * 0.8})`);
+        grad.addColorStop(0.35, `rgba(${colors.star}, ${m.alpha * 0.85})`);
         grad.addColorStop(1, 'rgba(255,255,255,0)');
-
         ctx.beginPath();
         ctx.moveTo(m.x, m.y);
-        ctx.lineTo(m.x + m.len, m.y - m.len * 0.65);
+        ctx.lineTo(m.x + m.len, m.y - m.len * 0.62);
         ctx.strokeStyle = grad;
-        ctx.lineWidth = 2;
+        ctx.lineWidth = 2.2;
         ctx.stroke();
+      }
+
+      for (let i = bursts.length - 1; i >= 0; i--) {
+        const b = bursts[i];
+        b.x += b.vx;
+        b.y += b.vy;
+        b.vx *= 0.96;
+        b.vy *= 0.96;
+        b.alpha -= 0.028;
+        if (b.alpha <= 0) { bursts.splice(i, 1); continue; }
+        ctx.beginPath();
+        ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${colors.star}, ${b.alpha})`;
+        ctx.fill();
       }
 
       requestAnimationFrame(animateSpace);
@@ -2878,46 +3713,54 @@
     animateSpace();
 
     /* =====================================================
-       3. SCROLL PARALLAX + PROGRESS BEAM + NAVBAR + HUD
+       3. SCROLL PARALLAX + ACTIVE NAV SPY + PROGRESS
        ===================================================== */
     const navbar = document.getElementById('navbar');
     const progressEl = document.getElementById('scrollProgress');
     const scrollTopBtn = document.getElementById('scrollTopBtn');
     const parallaxEls = document.querySelectorAll('[data-parallax]');
+    const sections = document.querySelectorAll('section[id]');
+    const navAnchors = document.querySelectorAll('#navLinks a');
 
     window.addEventListener('scroll', () => {
       const currY = window.scrollY;
-      scrollVelocity = Math.max(-45, Math.min(45, currY - lastScrollY));
+      scrollVelocity = Math.max(-48, Math.min(48, currY - lastScrollY));
       lastScrollY = currY;
 
-      // Progress bar
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
       const percent = docHeight > 0 ? (currY / docHeight) * 100 : 0;
       progressEl.style.width = `${percent}%`;
 
-      // Navbar & back-to-top toggle
       navbar.classList.toggle('scrolled', currY > 35);
       scrollTopBtn.classList.toggle('show', currY > 450);
 
-      // Smooth parallax orbs movement with scroll
       parallaxEls.forEach((el) => {
         const speed = parseFloat(el.dataset.parallax);
         el.style.transform = `translate3d(0, ${currY * speed}px, 0)`;
       });
+
+      let currentId = 'home';
+      sections.forEach((sec) => {
+        if (currY >= sec.offsetTop - 220) currentId = sec.id;
+      });
+      navAnchors.forEach((a) => {
+        a.classList.toggle('active', a.getAttribute('href') === `#${currentId}`);
+      });
     }, { passive: true });
 
     scrollTopBtn.addEventListener('click', () => {
+      playClickTone(680);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
     /* =====================================================
-       4. 3D INTERACTIVE HUD & SERVICE CARDS TILT
+       4. 3D INTERACTIVE HUD, SERVICE TILT & MAGNETIC BUTTONS
        ===================================================== */
     const hudStage = document.getElementById('hudStage');
     if (hudStage && window.innerWidth > 768) {
       document.addEventListener('mousemove', (e) => {
-        const rx = ((e.clientY / window.innerHeight) - 0.5) * -18;
-        const ry = ((e.clientX / window.innerWidth) - 0.5) * 18;
+        const rx = ((e.clientY / window.innerHeight) - 0.5) * -20;
+        const ry = ((e.clientX / window.innerWidth) - 0.5) * 20;
         hudStage.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
       });
     }
@@ -2930,9 +3773,9 @@
         card.style.setProperty('--mx', `${(x / rect.width) * 100}%`);
         card.style.setProperty('--my', `${(y / rect.height) * 100}%`);
         if (window.innerWidth > 900) {
-          const rotY = ((x / rect.width) - 0.5) * 9;
-          const rotX = ((y / rect.height) - 0.5) * -9;
-          card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-6px)`;
+          const rotY = ((x / rect.width) - 0.5) * 10;
+          const rotX = ((y / rect.height) - 0.5) * -10;
+          card.style.transform = `perspective(950px) rotateX(${rotX}deg) rotateY(${rotY}deg) translateY(-7px)`;
         }
       });
       card.addEventListener('mouseleave', () => {
@@ -2940,17 +3783,32 @@
       });
     });
 
+    document.querySelectorAll('.magnetic-btn').forEach((btn) => {
+      btn.addEventListener('mousemove', (e) => {
+        if (window.innerWidth < 900) return;
+        const r = btn.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width / 2)) * 0.16;
+        const dy = (e.clientY - (r.top + r.height / 2)) * 0.16;
+        btn.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+
     /* =====================================================
        5. DEVELOPER TERMINAL TYPING ENGINE
        ===================================================== */
     const commands = [
-      'deploy.website("TargetMedia_Pro") // 200 OK',
+      'deploy.website("TargetMedia_Royal") // 200 OK',
       'launch.ads({ target: "Iraq & Gulf", roi: "+410%" })',
       'build.app("Store + WhatsApp Checkout") // READY',
       'boost.social(["Instagram", "TikTok", "Telegram"])',
       'support.celebrities({ mode: "EXPLORE_TREND" })'
     ];
-    let cmdIdx = 0, charIdx = 0, deleting = false;
+    let cmdIdx = 0;
+    let charIdx = commands[0].length;
+    let deleting = true;
     const typedEl = document.getElementById('typedCommand');
 
     function typeLoop() {
@@ -2959,7 +3817,7 @@
         typedEl.textContent = current.slice(0, ++charIdx);
         if (charIdx === current.length) {
           deleting = true;
-          return setTimeout(typeLoop, 1750);
+          return setTimeout(typeLoop, 1850);
         }
       } else {
         typedEl.textContent = current.slice(0, --charIdx);
@@ -2969,32 +3827,63 @@
           return setTimeout(typeLoop, 320);
         }
       }
-      setTimeout(typeLoop, deleting ? 26 : 48);
+      setTimeout(typeLoop, deleting ? 24 : 46);
     }
-    typeLoop();
+    setTimeout(typeLoop, 2200);
 
     /* =====================================================
-       6. THEME SWITCHER & MOBILE MENU
+       6. 3-THEME LUXURY SWITCHER + SOUND TOGGLE + MOBILE MENU
        ===================================================== */
+    const themes = [
+      { id: 'gold', name: 'المظهر الملكي الذهبي ✨' },
+      { id: 'cyber', name: 'المظهر السيبراني النيون ⚡' },
+      { id: 'emerald', name: 'المظهر الزمردي الفاخر 💎' }
+    ];
+    let currentThemeIdx = 0;
+
+    try {
+      const saved = localStorage.getItem('tm_theme');
+      const idx = themes.findIndex((t) => t.id === saved);
+      if (idx !== -1) {
+        currentThemeIdx = idx;
+        document.documentElement.setAttribute('data-theme', themes[idx].id);
+      }
+    } catch (e) {}
+
     const themeToggle = document.getElementById('themeToggle');
     themeToggle.addEventListener('click', () => {
-      const root = document.documentElement;
-      const next = root.getAttribute('data-theme') === 'gold' ? 'cyber' : 'gold';
-      root.setAttribute('data-theme', next);
+      currentThemeIdx = (currentThemeIdx + 1) % themes.length;
+      const t = themes[currentThemeIdx];
+      document.documentElement.setAttribute('data-theme', t.id);
+      try { localStorage.setItem('tm_theme', t.id); } catch (e) {}
+      playClickTone(740);
+      showToast(`تم التبديل إلى: ${t.name}`);
+    });
+
+    const soundToggle = document.getElementById('soundToggle');
+    soundToggle.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      soundToggle.classList.toggle('sound-on', soundEnabled);
+      soundToggle.innerHTML = `<span class="ic">${renderIcon(soundEnabled ? 'vol-on' : 'vol-off')}</span>`;
+      if (soundEnabled) {
+        playClickTone(620);
+        showToast('تم تفعيل المؤثرات الصوتية التفاعلية 🔊');
+      } else {
+        showToast('تم كتم المؤثرات الصوتية');
+      }
     });
 
     const menuToggle = document.getElementById('menuToggle');
     const mobileMenu = document.getElementById('mobileMenu');
     menuToggle.addEventListener('click', () => {
+      playClickTone(520);
       mobileMenu.classList.toggle('open');
-      menuToggle.innerHTML = mobileMenu.classList.contains('open')
-        ? '<i class="fa-solid fa-xmark"></i>'
-        : '<i class="fa-solid fa-bars"></i>';
+      menuToggle.innerHTML = `<span class="ic">${renderIcon(mobileMenu.classList.contains('open') ? 'x' : 'menu')}</span>`;
     });
     mobileMenu.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         mobileMenu.classList.remove('open');
-        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        menuToggle.innerHTML = `<span class="ic">${renderIcon('menu')}</span>`;
       });
     });
 
@@ -3006,6 +3895,7 @@
 
     filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
+        playClickTone(600);
         filterBtns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
@@ -3024,14 +3914,13 @@
         if (!entry.isIntersecting) return;
         entry.target.classList.add('visible');
 
-        // Animate stats inside
         entry.target.querySelectorAll('.stat-num').forEach((numEl) => {
           if (numEl.dataset.done) return;
           numEl.dataset.done = '1';
           const target = parseInt(numEl.dataset.target, 10);
           const prefix = numEl.dataset.prefix || '';
           const startVal = target === 2017 ? 1995 : 0;
-          const duration = 1400;
+          const duration = 1450;
           const startTime = performance.now();
 
           function step(now) {
@@ -3044,7 +3933,6 @@
           requestAnimationFrame(step);
         });
 
-        // Animate growth bars inside
         entry.target.querySelectorAll('.growth-bar').forEach((bar) => {
           bar.style.width = bar.dataset.width;
         });
@@ -3054,15 +3942,26 @@
     document.querySelectorAll('.reveal').forEach((el) => revealObs.observe(el));
 
     /* =====================================================
-       9. INTERACTIVE SMART ORDER BUILDER (WHATSAPP)
+       9. INTERACTIVE SMART ORDER BUILDER + SERVICE SYNC
        ===================================================== */
     const serviceChips = document.querySelectorAll('#serviceChips .select-chip');
     const platformChips = document.querySelectorAll('#platformChips .select-chip');
     const tierChips = document.querySelectorAll('#tierChips .select-chip');
+    const serviceAddBtns = document.querySelectorAll('.srv-add-btn');
     const clientNameInput = document.getElementById('clientName');
     const clientNoteInput = document.getElementById('clientNote');
     const orderPreview = document.getElementById('orderPreview');
     const sendOrderWa = document.getElementById('sendOrderWa');
+    const selectedCountBadge = document.getElementById('selectedCountBadge');
+
+    function syncServiceCardsFromChips() {
+      const activeSet = new Set([...serviceChips].filter(c => c.classList.contains('selected')).map(c => c.dataset.val));
+      serviceAddBtns.forEach((btn) => {
+        const on = activeSet.has(btn.dataset.bindService);
+        btn.classList.toggle('added', on);
+        btn.innerHTML = `<span class="ic">${renderIcon(on ? 'check' : 'plus')}</span>`;
+      });
+    }
 
     function updateOrderSummary() {
       const selectedServices = [...serviceChips].filter(c => c.classList.contains('selected')).map(c => c.dataset.val);
@@ -3070,6 +3969,10 @@
       const selectedTier = [...tierChips].find(c => c.classList.contains('selected'))?.dataset.val || 'باقة احترافية';
       const name = clientNameInput.value.trim();
       const note = clientNoteInput.value.trim();
+
+      if (selectedCountBadge) {
+        selectedCountBadge.textContent = `${selectedServices.length} ${selectedServices.length === 1 ? 'خدمة' : 'خدمات'}`;
+      }
 
       const msgLines = [
         'السلام عليكم فريق تاركت ميديا (Target Media) 🚀',
@@ -3086,19 +3989,35 @@
       const fullMsg = msgLines.join('\n');
       orderPreview.textContent = fullMsg;
       sendOrderWa.href = `https://wa.me/9647802778851?text=${encodeURIComponent(fullMsg)}`;
+      syncServiceCardsFromChips();
     }
 
     serviceChips.forEach(chip => chip.addEventListener('click', () => {
+      playClickTone(640);
       chip.classList.toggle('selected');
       updateOrderSummary();
     }));
 
+    serviceAddBtns.forEach(btn => btn.addEventListener('click', () => {
+      const targetVal = btn.dataset.bindService;
+      const chip = [...serviceChips].find(c => c.dataset.val === targetVal);
+      if (chip) {
+        playClickTone(720);
+        chip.classList.toggle('selected');
+        const added = chip.classList.contains('selected');
+        updateOrderSummary();
+        showToast(added ? `تمت إضافة "${targetVal}" لطلبك ✨` : `تمت إزالة "${targetVal}" من طلبك`);
+      }
+    }));
+
     platformChips.forEach(chip => chip.addEventListener('click', () => {
+      playClickTone(580);
       chip.classList.toggle('selected');
       updateOrderSummary();
     }));
 
     tierChips.forEach(chip => chip.addEventListener('click', () => {
+      playClickTone(660);
       tierChips.forEach(c => c.classList.remove('selected'));
       chip.classList.add('selected');
       updateOrderSummary();
@@ -3106,6 +4025,18 @@
 
     clientNameInput.addEventListener('input', updateOrderSummary);
     clientNoteInput.addEventListener('input', updateOrderSummary);
+
+    document.getElementById('copyOrderBtn').addEventListener('click', () => {
+      playClickTone(780);
+      spawnBurst(window.innerWidth / 2, window.innerHeight / 2, 26);
+      copyTextSafe(orderPreview.textContent, 'تم نسخ تفاصيل طلبك بنجاح! 📋');
+    });
+
+    document.getElementById('copyPhoneBtn').addEventListener('click', () => {
+      playClickTone(760);
+      copyTextSafe('07802778851', 'تم نسخ رقم واتساب تاركت ميديا: 07802778851 📱');
+    });
+
     updateOrderSummary();
 
     /* =====================================================
@@ -3160,6 +4091,7 @@
 
     document.querySelectorAll('.article-card').forEach((card) => {
       card.addEventListener('click', () => {
+        playClickTone(620);
         const data = articlesData[card.dataset.article];
         modalCat.textContent = data.cat;
         modalTitle.textContent = data.title;
@@ -3172,12 +4104,16 @@
     modal.addEventListener('click', (e) => {
       if (e.target === modal) modal.classList.remove('open');
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+    });
 
     /* =====================================================
        11. FAQ ACCORDION
        ===================================================== */
     document.querySelectorAll('.faq-q').forEach((btn) => {
       btn.addEventListener('click', () => {
+        playClickTone(540);
         const item = btn.parentElement;
         const isActive = item.classList.contains('active');
         document.querySelectorAll('.faq-item').forEach((i) => i.classList.remove('active'));
